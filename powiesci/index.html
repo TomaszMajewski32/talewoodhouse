@@ -184,9 +184,44 @@
 
   <footer class="foot">
     <div class="wrap">
+      <section class="newsletter" aria-labelledby="newsletter">
+        <h2 id="newsletter"><span class="t-pl" lang="pl">Newsletter</span><span class="t-en" lang="en">Newsletter</span></h2>
+        <p class="newsletter__lead t-pl" lang="pl">Krótka wiadomość o nowych książkach i sprawach wydawnictwa. Bez ciśnienia, z możliwością wypisu w każdej chwili.</p>
+        <p class="newsletter__lead t-en" lang="en">A short note about new books and publisher news. No pressure, and you can unsubscribe at any time.</p>
+        <form class="site-form site-form--news" data-form="newsletter" action="#" method="post">
+          <p class="form__status" hidden></p>
+          <div class="form__hp" aria-hidden="true">
+            <label>Leave this field empty
+              <input type="text" name="_gotcha" tabindex="-1" autocomplete="off">
+            </label>
+          </div>
+          <label class="form__field">
+            <span class="t-pl" lang="pl">Adres e-mail</span>
+            <span class="t-en" lang="en">Email address</span>
+            <input type="email" name="email" required autocomplete="email" inputmode="email">
+          </label>
+          <label class="form__consent">
+            <input type="checkbox" name="consent" value="yes" required>
+            <span class="t-pl" lang="pl">Zgadzam się na wysyłkę newslettera na podany adres i akceptuję <a href="../regulamin/index.html">Regulamin</a>. Informacje o danych są w <a href="../polityka-prywatnosci/index.html">Polityce prywatności</a>.</span>
+            <span class="t-en" lang="en">I agree to receive the newsletter at this address and I accept the <a href="../regulamin/index.html">Terms</a>. Information about data is in the <a href="../polityka-prywatnosci/index.html">Privacy policy</a>.</span>
+          </label>
+          <p class="form__soon t-pl" lang="pl">Zapis będzie dostępny wkrótce. Do tego czasu można napisać na kontakt@talewoodhouse.com.</p>
+          <p class="form__soon t-en" lang="en">Sign-up will be available soon. Until then, you can write to kontakt@talewoodhouse.com.</p>
+          <button class="form__btn" type="submit" disabled>
+            <span class="t-pl" lang="pl">Wkrótce</span>
+            <span class="t-en" lang="en">Coming soon</span>
+          </button>
+        </form>
+      </section>
       <p class="foot__copy">© 2026 Talewood House</p>
       <p class="foot__imprint t-pl" lang="pl">Wydawca: Talewood House. Sprzedawca: EMI Emilia Podgórska.</p>
       <p class="foot__imprint t-en" lang="en">Publisher: Talewood House. Seller: EMI Emilia Podgórska.</p>
+      <nav class="foot__links" aria-label="Informacje prawne / Legal">
+        <a href="../kontakt/index.html"><span class="t-pl" lang="pl">Kontakt</span><span class="t-en" lang="en">Contact</span></a>
+        <a href="../polityka-prywatnosci/index.html"><span class="t-pl" lang="pl">Polityka prywatności</span><span class="t-en" lang="en">Privacy policy</span></a>
+        <a href="../regulamin/index.html"><span class="t-pl" lang="pl">Regulamin</span><span class="t-en" lang="en">Terms</span></a>
+        <a href="../cookies/index.html"><span class="t-pl" lang="pl">Cookies</span><span class="t-en" lang="en">Cookies</span></a>
+      </nav>
     </div>
   </footer>
 
