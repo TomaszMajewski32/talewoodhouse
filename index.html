@@ -4,8 +4,17 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Talewood House</title>
-  <meta name="description" content="Talewood House — małe, niezależne wydawnictwo. Przygotowujemy książki i albumy, które zostają z Czytelnikiem na dłużej.">
+  <meta name="description" content="Talewood House: małe, niezależne wydawnictwo. Pięć działów: poradniki, romans, fantasy, powieści i edukacja finansowa. Pierwsze tytuły są już w sprzedaży.">
+  <link rel="canonical" href="https://talewoodhouse.com/">
   <meta name="theme-color" content="#F3EBDA">
+  <meta property="og:title" content="Talewood House">
+  <meta property="og:description" content="Talewood House: małe, niezależne wydawnictwo. Pięć działów: poradniki, romans, fantasy, powieści i edukacja finansowa. Pierwsze tytuły są już w sprzedaży.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://talewoodhouse.com/">
+  <meta property="og:image" content="https://talewoodhouse.com/images/dzialy/poradniki.jpg">
+  <meta property="og:locale" content="pl_PL">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="icon" href="images/favicon-32.png" type="image/png" sizes="32x32">
@@ -13,14 +22,6 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body data-lang="pl">
-  <!--
-    ============================================================
-    KONFIGURACJA LINKSÓW
-    Instagram i Facebook są już wpisane.
-    Żeby zmienić adres, popraw pole poniżej (pełny https://...).
-    Puste pole = przycisk widoczny, ale oznaczony „wkrótce” i bez działania.
-    ============================================================
-  -->
   <script>
     window.TALEWOOD = {
       facebook: "https://www.facebook.com/share/1FjmEsEHjP/",
@@ -28,11 +29,11 @@
     };
   </script>
 
-  <a class="skip" href="#tresc">Przejdź do treści</a>
+  <a class="skip" href="#tresc"><span class="t-pl" lang="pl">Przejdź do treści</span><span class="t-en" lang="en">Skip to content</span></a>
 
   <header class="top">
     <div class="wrap top__inner">
-      <a class="logo" href="/" aria-current="page">
+      <a class="logo" href="index.html" aria-current="page">
         <img class="logo__mark" src="images/monogram.png" width="274" height="274" alt="">
         <span class="logo__text">
           <span class="logo__name">Talewood House</span>
@@ -46,8 +47,14 @@
         <button type="button" class="lang__btn" data-set-lang="en" aria-pressed="false">EN</button>
       </div>
     </div>
+    <nav class="nav wrap" aria-label="Nawigacja / Navigation">
+        <a href="poradniki/index.html"><span class="t-pl" lang="pl">Poradniki</span><span class="t-en" lang="en">Guides</span></a>
+        <a href="romans/index.html"><span class="t-pl" lang="pl">Romans</span><span class="t-en" lang="en">Romance</span></a>
+        <a href="fantasy-dark-romance/index.html"><span class="t-pl" lang="pl">Fantasy</span><span class="t-en" lang="en">Fantasy</span></a>
+        <a href="powiesci/index.html"><span class="t-pl" lang="pl">Powieści</span><span class="t-en" lang="en">Novels</span></a>
+        <a href="ekonomia/index.html"><span class="t-pl" lang="pl">Ekonomia</span><span class="t-en" lang="en">Economy</span></a>
+    </nav>
   </header>
-
   <main id="tresc">
     <section class="intro wrap" aria-labelledby="o-nas">
       <p class="eyebrow" id="o-nas">
@@ -57,116 +64,76 @@
       <div class="intro__text t-pl" lang="pl">
         <p>Cześć, tu Talewood House.</p>
         <p>Jesteśmy małym, niezależnym wydawnictwem. Przygotowujemy książki i albumy, które zostają z Czytelnikiem na dłużej.</p>
-        <p>Na początek kilka ścieżek: poradnik „Odnalazłam siebie” autorki Emi Wood; powieści obyczajowo-romantyczne z pazurem, dla dorosłych czytelniczek; a osobno nowe przekłady klasyki z domeny publicznej.</p>
-        <p>Sprzedaż planujemy online, w Europie. Pierwsze tytuły pojawią się, gdy będą gotowe. Do tego czasu opowiadamy tu, nad czym pracujemy.</p>
-        <p>Jeśli lubicie książki, które zostają w domu — miło będzie iść dalej razem.</p>
+        <p>Stronę podzieliliśmy na pięć działów: poradniki, romans, fantasy i dark romance, powieści oraz ekonomię. W każdym znajdziesz opisy, a przy tytułach już dostępnych przyciski „Kup w…”, które prowadzą prosto do sklepu. Własnej kasy na tej stronie nie ma.</p>
+        <p>Jeśli lubicie książki, które zostają w domu, miło będzie iść dalej razem.</p>
       </div>
       <div class="intro__text t-en" lang="en">
         <p>Hello, this is Talewood House.</p>
         <p>We are a small independent publisher. We prepare books and albums meant to stay with the reader.</p>
-        <p>To begin with, a few paths: the guide “I Found Myself” by Emi Wood; contemporary romantic novels with an edge, for adult women readers; and, separately, new translations of public-domain classics.</p>
-        <p>We plan to sell our books online, in Europe. The first titles will appear when they are ready. Until then, this is where we share what we are working on.</p>
-        <p>If you like books that stay in the home — we would be glad to go on together.</p>
+        <p>The site is arranged in five sections: guides, romance, fantasy and dark romance, novels, and economy. Each one has descriptions, and titles already on sale have “Buy at…” buttons that go straight to the store. There is no checkout on this site.</p>
+        <p>If you like books that stay in the home, we would be glad to go on together.</p>
       </div>
     </section>
 
-    <section class="works wrap" aria-labelledby="w-przygotowaniu">
-      <h2 id="w-przygotowaniu">
-        <span class="t-pl" lang="pl">W przygotowaniu</span>
-        <span class="t-en" lang="en">In preparation</span>
+    <section class="wrap" aria-labelledby="dzialy">
+      <h2 id="dzialy">
+        <span class="t-pl" lang="pl">Działy</span><span class="t-en" lang="en">Sections</span>
       </h2>
-      <p class="works__lead t-pl" lang="pl">Tytuły podamy, gdy będą ustalone. Na razie mówimy: wkrótce.</p>
-      <p class="works__lead t-en" lang="en">We will share titles once they are decided. For now, we simply say: coming soon.</p>
-
-      <!--
-        LISTA „W PRZYGOTOWANIU”
-        Żeby dodać kolejną pozycję: skopiuj cały blok <article class="work">…</article>
-        (ostatni widoczny, albo szablon na samym dole tej sekcji) i wklej go
-        pod poprzednią pozycją. Uzupełnij tytuł i krótki opis po polsku (t-pl)
-        oraz po angielsku (t-en). Nie wpisuj dat premiery ani cen,
-        dopóki nie są ustalone. Okładkę dodajesz opcjonalnie: <img> w .work__cover.
-      -->
-
-      <article class="work work--feature">
-        <div class="work__cover">
-          <img src="images/odnalazlam-siebie.jpg" width="720" height="900" alt="Okładka poradnika „Odnalazłam siebie” — Emi Wood, Talewood House">
-        </div>
-        <div class="work__body">
-          <p class="work__kind t-pl" lang="pl">Poradnik</p>
-          <p class="work__kind t-en" lang="en">A guide</p>
-          <h3>
-            <span class="t-pl" lang="pl">Odnalazłam siebie</span>
-            <span class="t-en" lang="en">I Found Myself</span>
-          </h3>
-          <p class="t-pl" lang="pl">Poradnik po rozstaniu, autorka Emi Wood. Powstaje też po angielsku <em>I Found Myself</em> i po hiszpańsku <em>Me reencontré</em>.</p>
-          <p class="t-en" lang="en">A guide for the time after a relationship ends, by Emi Wood. Editions in Polish (<em>Odnalazłam siebie</em>), English and Spanish (<em>Me reencontré</em>).</p>
-          <p class="work__soon t-pl" lang="pl">Wkrótce</p>
-          <p class="work__soon t-en" lang="en">Coming soon</p>
-        </div>
-      </article>
-
-      <article class="work">
-        <div class="work__body">
-          <p class="work__kind t-pl" lang="pl">Powieść</p>
-          <p class="work__kind t-en" lang="en">A novel</p>
-          <h3>
-            <span class="t-pl" lang="pl">Powieść — tytuł wkrótce</span>
-            <span class="t-en" lang="en">A novel — title coming soon</span>
-          </h3>
-          <p class="t-pl" lang="pl">Historia, nad którą właśnie pracujemy. Tytuł podamy, gdy będzie ustalony.</p>
-          <p class="t-en" lang="en">A story we are working on now. We will share the title once it is decided.</p>
-        </div>
-      </article>
-
-
-      <article class="work">
-        <div class="work__body">
-          <p class="work__kind t-pl" lang="pl">Powieści</p>
-          <p class="work__kind t-en" lang="en">Novels</p>
-          <h3>
-            <span class="t-pl" lang="pl">Powieści obyczajowo-romantyczne z pazurem</span>
-            <span class="t-en" lang="en">Contemporary romantic novels with an edge</span>
-          </h3>
-          <p class="t-pl" lang="pl">Pisane dla dorosłych czytelniczek. Tytuły podamy, gdy będą ustalone.</p>
-          <p class="t-en" lang="en">Written for adult women readers. Titles will follow once they are decided.</p>
-        </div>
-      </article>
-
-      <article class="work">
-        <div class="work__body">
-          <p class="work__kind t-pl" lang="pl">Przekłady</p>
-          <p class="work__kind t-en" lang="en">Translations</p>
-          <h3>
-            <span class="t-pl" lang="pl">Nowe przekłady klasyki</span>
-            <span class="t-en" lang="en">New translations of the classics</span>
-          </h3>
-          <p class="t-pl" lang="pl">Osobno pracujemy nad nowymi przekładami dzieł z domeny publicznej.</p>
-          <p class="t-en" lang="en">Separately, we are also working on new translations of public-domain classics.</p>
-        </div>
-      </article>
-
-      <!--
-        SZABLON KOLEJNEJ POZYCJI (skopiuj, odkomentuj i uzupełnij):
-
-        <article class="work">
-          <div class="work__body">
-            <p class="work__kind t-pl" lang="pl">Poradnik / Powieść / Seria</p>
-            <p class="work__kind t-en" lang="en">A guide / A novel / A series</p>
-            <h3>
-              <span class="t-pl" lang="pl">Tytuł po polsku</span>
-              <span class="t-en" lang="en">Title in English</span>
-            </h3>
-            <p class="t-pl" lang="pl">Krótki opis. Bez daty premiery i bez ceny, dopóki nie są ustalone.</p>
-            <p class="t-en" lang="en">A short description. No publication date or price until they are set.</p>
+      <div class="departments">
+        <a class="dept" href="poradniki/index.html">
+          <img class="dept__img" src="images/dzialy/poradniki-kafel.jpg" width="900" height="506" alt="">
+          <div class="dept__body">
+            <h2><span class="t-pl" lang="pl">Poradniki</span><span class="t-en" lang="en">Guides</span></h2>
+            <p class="t-pl" lang="pl">Poradniki Emi Wood o życiu po trudnym związku, o granicach i o odpoczynku. Pierwsze tytuły są już w sprzedaży.</p>
+            <p class="t-en" lang="en">Guides by Emi Wood about life after a difficult relationship, about boundaries and about rest. The first titles are already on sale.</p>
+            <span class="dept__go"><span class="t-pl" lang="pl">Przejdź do działu</span><span class="t-en" lang="en">Open this section</span></span>
           </div>
-        </article>
-      -->
+        </a>
+        <a class="dept" href="romans/index.html">
+          <img class="dept__img" src="images/dzialy/romans-kafel.jpg" width="900" height="506" alt="">
+          <div class="dept__body">
+            <h2><span class="t-pl" lang="pl">Romans</span><span class="t-en" lang="en">Romance</span></h2>
+            <p class="t-pl" lang="pl">Seria Lato: cztery samodzielne powieści, każda z inną bohaterką i innym miejscem.</p>
+            <p class="t-en" lang="en">The Lato series: four stand-alone novels, each with a different heroine and a different setting.</p>
+            <span class="dept__go"><span class="t-pl" lang="pl">Przejdź do działu</span><span class="t-en" lang="en">Open this section</span></span>
+          </div>
+        </a>
+        <a class="dept" href="fantasy-dark-romance/index.html">
+          <img class="dept__img" src="images/dzialy/fantasy-kafel.jpg" width="900" height="506" alt="">
+          <div class="dept__body">
+            <h2><span class="t-pl" lang="pl">Fantasy i dark romance</span><span class="t-en" lang="en">Fantasy and dark romance</span></h2>
+            <p class="t-pl" lang="pl">Powieści fantasy z romansem, dla dorosłych. Pierwszy tom serii Krew Saverny jest w przygotowaniu.</p>
+            <p class="t-en" lang="en">Fantasy novels with a romance, for adult readers. The first book of the Krew Saverny series is being prepared.</p>
+            <span class="dept__go"><span class="t-pl" lang="pl">Przejdź do działu</span><span class="t-en" lang="en">Open this section</span></span>
+          </div>
+        </a>
+        <a class="dept" href="powiesci/index.html">
+          <img class="dept__img" src="images/dzialy/powiesci-kafel.jpg" width="900" height="506" alt="">
+          <div class="dept__body">
+            <h2><span class="t-pl" lang="pl">Powieści</span><span class="t-en" lang="en">Novels</span></h2>
+            <p class="t-pl" lang="pl">Historie, które wyrastają z tematów poradników: wychodzenie z przemocy, powrót do zwyczajnego życia.</p>
+            <p class="t-en" lang="en">Stories that grow from the same ground as the guides: leaving violence, and finding an ordinary life again.</p>
+            <span class="dept__go"><span class="t-pl" lang="pl">Przejdź do działu</span><span class="t-en" lang="en">Open this section</span></span>
+          </div>
+        </a>
+        <a class="dept" href="ekonomia/index.html">
+          <img class="dept__img" src="images/dzialy/ekonomia-kafel.jpg" width="900" height="506" alt="">
+          <div class="dept__body">
+            <h2><span class="t-pl" lang="pl">Ekonomia</span><span class="t-en" lang="en">Economy</span></h2>
+            <p class="t-pl" lang="pl">Edukacja finansowa, podstawy rynku walutowego, prowadzenie budżetu i firmy. Bez rad inwestycyjnych.</p>
+            <p class="t-en" lang="en">Financial education, the basics of the currency market, household budgets and running a firm. No investment advice.</p>
+            <span class="dept__go"><span class="t-pl" lang="pl">Przejdź do działu</span><span class="t-en" lang="en">Open this section</span></span>
+          </div>
+        </a>
+      </div>
+      <div class="home-note">
+        <p class="t-pl" lang="pl">Osobno pracujemy też nad nowymi przekładami dzieł z domeny publicznej. Gdy będą gotowe, znajdą tu własne miejsce.</p>
+        <p class="t-en" lang="en">Separately, we are also working on new translations of public-domain classics. When they are ready, they will have a place here.</p>
+      </div>
     </section>
-
     <section class="contact wrap" aria-labelledby="kontakt">
       <h2 id="kontakt">
-        <span class="t-pl" lang="pl">Kontakt</span>
-        <span class="t-en" lang="en">Contact</span>
+        <span class="t-pl" lang="pl">Kontakt</span><span class="t-en" lang="en">Contact</span>
       </h2>
       <ul class="mails">
         <li>
@@ -211,51 +178,6 @@
     </div>
   </footer>
 
-  <script>
-    (function () {
-      var cfg = window.TALEWOOD || {};
-      var links = document.querySelectorAll("[data-social]");
-      for (var i = 0; i < links.length; i++) {
-        var a = links[i];
-        var key = a.getAttribute("data-social");
-        var url = (cfg[key] || "").trim();
-        var soon = a.querySelectorAll(".social__soon");
-        if (url) {
-          a.setAttribute("href", url);
-          a.setAttribute("target", "_blank");
-          a.setAttribute("rel", "noopener noreferrer");
-          a.removeAttribute("aria-disabled");
-          for (var s = 0; s < soon.length; s++) soon[s].hidden = true;
-        } else {
-          a.setAttribute("href", "#");
-          a.setAttribute("aria-disabled", "true");
-          a.removeAttribute("target");
-          a.removeAttribute("rel");
-          a.addEventListener("click", function (e) { e.preventDefault(); });
-        }
-      }
-
-      var buttons = document.querySelectorAll("[data-set-lang]");
-      function setLang(lang) {
-        if (lang !== "en" && lang !== "pl") lang = "pl";
-        document.documentElement.lang = lang;
-        document.body.setAttribute("data-lang", lang);
-        for (var b = 0; b < buttons.length; b++) {
-          var on = buttons[b].getAttribute("data-set-lang") === lang;
-          buttons[b].classList.toggle("is-active", on);
-          buttons[b].setAttribute("aria-pressed", on ? "true" : "false");
-        }
-        try { localStorage.setItem("talewood-lang", lang); } catch (e) {}
-      }
-      for (var b = 0; b < buttons.length; b++) {
-        buttons[b].addEventListener("click", function () {
-          setLang(this.getAttribute("data-set-lang"));
-        });
-      }
-      var saved = null;
-      try { saved = localStorage.getItem("talewood-lang"); } catch (e) {}
-      setLang(saved || "pl");
-    })();
-  </script>
+  <script src="site.js"></script>
 </body>
 </html>
