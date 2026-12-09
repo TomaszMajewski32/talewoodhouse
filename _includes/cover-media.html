@@ -1,5 +1,8 @@
 {% if book.cover %}
-<img src="{{ book.cover }}" width="480" height="768" alt="{{ book.alt_pl | default: book.title }}"{% if book.alt_pl %} data-alt-pl="{{ book.alt_pl | escape }}"{% endif %}{% if book.alt_en %} data-alt-en="{{ book.alt_en | escape }}"{% endif %}{% if lazy %} loading="lazy" decoding="async"{% else %} fetchpriority="high"{% endif %}>
+<picture>
+  <source srcset="{{ book.cover | replace: '.jpg', '.webp' }}" type="image/webp">
+  <img src="{{ book.cover }}" width="{{ book.cover_w | default: 560 }}" height="{{ book.cover_h | default: 896 }}" alt="{{ book.alt_pl | default: book.title }}"{% if book.alt_pl %} data-alt-pl="{{ book.alt_pl | escape }}"{% endif %}{% if book.alt_en %} data-alt-en="{{ book.alt_en | escape }}"{% endif %}{% if lazy %} loading="lazy" decoding="async"{% else %} fetchpriority="high"{% endif %}>
+</picture>
 {% else %}
 <span class="text-tile">
   <strong>{{ book.title }}</strong>

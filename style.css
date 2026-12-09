@@ -1029,6 +1029,9 @@ html:not(.js) .stage__slide {
 .stage__actions { display: flex; flex-wrap: wrap; gap: 0.8rem 1.2rem; align-items: center; }
 .stage__cover { display: flex; justify-content: center; }
 .stage__cover .cover-link { position: relative; display: block; }
+.cover-link picture,
+.tile__cover picture,
+.card__cover picture { display: block; }
 .stage__cover img,
 .stage__cover .text-tile {
   width: min(22rem, 34vw);

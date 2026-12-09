@@ -154,8 +154,8 @@
   hook_pl: "W Savernie rany można przekazać."
   hook_en: "In Saverna, wounds can be passed on."
   cover: /images/okladki/rana-nie-twoja.jpg
-  alt_pl: "Zapowiedź powieści „Rana nie twoja”, Emi Wood, Talewood House. Okładki sklepowej jeszcze nie ma."
-  alt_en: "Announcement image for the novel Rana nie twoja, Emi Wood, Talewood House. A store cover is not in the files yet."
+  alt_pl: "Okładka powieści „Rana nie twoja”, Emi Wood, Talewood House"
+  alt_en: "Cover of the novel Rana nie twoja, Emi Wood, Talewood House"
   price: "29,90 zł"
   status: sale
   adult: true
@@ -163,8 +163,8 @@
   home_order: 1
   featured: true
   feature: 6
-  note_pl: "Powieść dla dorosłych (18+). Zawiera opisy przemocy i sceny intymne. Plik w repozytorium to karta tytułowa, nie osobna okładka sklepowa."
-  note_en: "A novel for adult readers (18+). It includes descriptions of violence and intimate scenes. The file in the repo is a title card, not a separate store cover."
+  note_pl: "Powieść dla dorosłych (18+). Zawiera opisy przemocy i sceny intymne."
+  note_en: "A novel for adult readers (18+). It includes descriptions of violence and intimate scenes."
   warn_pl: "18+. Opisy przemocy i sceny intymne."
   warn_en: "18+. Descriptions of violence and intimate scenes."
   stores:
@@ -372,6 +372,9 @@
   kind_en: "A guide"
   blurb_pl: "Poradnik Emi Wood. Wydanie polskie."
   blurb_en: "A guide by Emi Wood. Polish edition."
+  cover: /images/okladki/dosc-juz-mysle.jpg
+  alt_pl: "Okładka poradnika „Dość już myślę”, Emi Wood, Talewood House"
+  alt_en: "Cover of the guide Dość już myślę, Emi Wood, Talewood House"
   price: "29,90 zł"
   status: sale
   nowosc: true
@@ -393,6 +396,9 @@
   kind_en: "A guide"
   blurb_pl: "Poradnik Emi Wood. Wydanie polskie."
   blurb_en: "A guide by Emi Wood. Polish edition."
+  cover: /images/okladki/nie-musze-sie-wszystkim-podobac.jpg
+  alt_pl: "Okładka poradnika „Nie muszę się wszystkim podobać”, Emi Wood, Talewood House"
+  alt_en: "Cover of the guide Nie muszę się wszystkim podobać, Emi Wood, Talewood House"
   price: "29,90 zł"
   status: sale
   nowosc: true
@@ -414,6 +420,9 @@
   kind_en: "A guide"
   blurb_pl: "Poradnik Emi Wood. Wydanie polskie."
   blurb_en: "A guide by Emi Wood. Polish edition."
+  cover: /images/okladki/umiem-odpoczac.jpg
+  alt_pl: "Okładka poradnika „Umiem odpocząć”, Emi Wood, Talewood House"
+  alt_en: "Cover of the guide Umiem odpocząć, Emi Wood, Talewood House"
   price: "29,90 zł"
   status: sale
   nowosc: true
@@ -435,6 +444,9 @@
   kind_en: "A guide"
   blurb_pl: "Poradnik Emi Wood. Wydanie angielskie."
   blurb_en: "A guide by Emi Wood. English edition."
+  cover: /images/okladki/enough-overthinking.jpg
+  alt_pl: "Okładka poradnika „Enough Overthinking”, Emi Wood, Talewood House"
+  alt_en: "Cover of the guide Enough Overthinking, Emi Wood, Talewood House"
   status: sale
   nowosc: true
   home_order: 10
@@ -459,6 +471,9 @@
   kind_en: "A guide"
   blurb_pl: "Poradnik Emi Wood. Wydanie angielskie."
   blurb_en: "A guide by Emi Wood. English edition."
+  cover: /images/okladki/i-dont-have-to-please-everyone.jpg
+  alt_pl: "Okładka poradnika „I Don't Have to Please Everyone”, Emi Wood, Talewood House"
+  alt_en: "Cover of the guide I Don't Have to Please Everyone, Emi Wood, Talewood House"
   status: sale
   nowosc: true
   home_order: 11
@@ -483,6 +498,9 @@
   kind_en: "A guide"
   blurb_pl: "Poradnik Emi Wood. Wydanie angielskie."
   blurb_en: "A guide by Emi Wood. English edition."
+  cover: /images/okladki/i-can-rest.jpg
+  alt_pl: "Okładka poradnika „I Can Rest”, Emi Wood, Talewood House"
+  alt_en: "Cover of the guide I Can Rest, Emi Wood, Talewood House"
   status: sale
   nowosc: true
   home_order: 12
@@ -503,6 +521,9 @@
   kind_en: "A guide"
   blurb_pl: "Poradnik Emi Wood. Wydanie hiszpańskie."
   blurb_en: "A guide by Emi Wood. Spanish edition."
+  cover: /images/okladki/basta-de-pensarlo-todo.jpg
+  alt_pl: "Okładka poradnika „Basta de pensarlo todo”, Emi Wood, Talewood House"
+  alt_en: "Cover of the guide Basta de pensarlo todo, Emi Wood, Talewood House"
   status: sale
   nowosc: true
   home_order: 13
@@ -523,6 +544,9 @@
   kind_en: "A guide"
   blurb_pl: "Poradnik Emi Wood. Wydanie hiszpańskie."
   blurb_en: "A guide by Emi Wood. Spanish edition."
+  cover: /images/okladki/no-tengo-que-agradar-a-todos.jpg
+  alt_pl: "Okładka poradnika „No tengo que agradar a todos”, Emi Wood, Talewood House"
+  alt_en: "Cover of the guide No tengo que agradar a todos, Emi Wood, Talewood House"
   status: sale
   nowosc: true
   home_order: 14
@@ -543,6 +567,9 @@
   kind_en: "A guide"
   blurb_pl: "Poradnik Emi Wood. Wydanie hiszpańskie."
   blurb_en: "A guide by Emi Wood. Spanish edition."
+  cover: /images/okladki/se-descansar.jpg
+  alt_pl: "Okładka poradnika „Sé descansar”, Emi Wood, Talewood House"
+  alt_en: "Cover of the guide Sé descansar, Emi Wood, Talewood House"
   status: sale
   nowosc: true
   home_order: 15
@@ -563,6 +590,9 @@
   kind_en: "Czuwające z Vardeny, book 1"
   blurb_pl: "Powieść fantasy z romansem, Emi Wood. Tom 1 serii Czuwające z Vardeny."
   blurb_en: "A fantasy novel with a romance, by Emi Wood. Book 1 of Czuwające z Vardeny."
+  cover: /images/okladki/dziewiec-nocy-czuwania.jpg
+  alt_pl: "Okładka powieści „Dziewięć nocy czuwania”, Emi Wood, Talewood House"
+  alt_en: "Cover of the novel Dziewięć nocy czuwania, Emi Wood, Talewood House"
   price: "29,90 zł"
   status: sale
   nowosc: true
@@ -590,6 +620,9 @@
   kind_en: "Pakt Głębi, book 1"
   blurb_pl: "Mroczne romantasy Emi Wood, dla dorosłych (18+). Tom 1 serii Pakt Głębi."
   blurb_en: "Dark romantasy by Emi Wood, for adult readers (18+). Book 1 of Pakt Głębi."
+  cover: /images/okladki/nie-zejde-pod-wode.jpg
+  alt_pl: "Okładka powieści „Nie zejdę pod wodę”, Emi Wood, Talewood House"
+  alt_en: "Cover of the novel Nie zejdę pod wodę, Emi Wood, Talewood House"
   price: "29,90 zł"
   status: sale
   adult: true
@@ -612,6 +645,9 @@
   kind_en: "Szkliste Piaski, book 1"
   blurb_pl: "Mroczne romantasy Emi Wood, dla dorosłych (18+). Tom 1 serii Szkliste Piaski."
   blurb_en: "Dark romantasy by Emi Wood, for adult readers (18+). Book 1 of Szkliste Piaski."
+  cover: /images/okladki/morze-pod-piaskiem.jpg
+  alt_pl: "Okładka powieści „Morze pod piaskiem”, Emi Wood, Talewood House"
+  alt_en: "Cover of the novel Morze pod piaskiem, Emi Wood, Talewood House"
   price: "29,90 zł"
   status: sale
   adult: true
@@ -634,6 +670,9 @@
   kind_en: "Zakon Białej Grani, book 1"
   blurb_pl: "Mroczne romantasy Emi Wood, dla dorosłych (18+). Tom 1 serii Zakon Białej Grani."
   blurb_en: "Dark romantasy by Emi Wood, for adult readers (18+). Book 1 of Zakon Białej Grani."
+  cover: /images/okladki/nosze-grzechy-krola.jpg
+  alt_pl: "Okładka powieści „Noszę grzechy króla”, Emi Wood, Talewood House"
+  alt_en: "Cover of the novel Noszę grzechy króla, Emi Wood, Talewood House"
   price: "29,90 zł"
   status: sale
   adult: true
@@ -658,6 +697,8 @@
   blurb_pl: "Arkusz do zapisu własnych transakcji, z kalkulatorem wielkości pozycji i prostym podsumowaniem. Narzędzie do porządkowania notatek, nie poradnik, jak inwestować."
   blurb_en: "A spreadsheet for logging your own trades, with a position-size calculator and a simple summary. A tool for keeping notes, not a guide on how to invest."
   cover: /images/okladki/dziennik-tradingowy.jpg
+  cover_w: 480
+  cover_h: 640
   alt_pl: "Zapowiedź arkusza „Dziennik tradingowy”"
   alt_en: "Announcement image for the Trading journal spreadsheet"
   status: soon
