@@ -1,0 +1,100 @@
+- id: poradniki
+  path: /poradniki/
+  title_pl: Poradniki
+  title_en: Guides
+  hero: /images/dzialy/poradniki.jpg
+  hero_alt_pl: "Kubek herbaty, notes i ciepłe światło lampy na drewnianym stole."
+  hero_alt_en: "A cup of tea, a notebook and warm lamplight on a wooden table."
+  hero_lead_pl: "Można wracać do siebie we własnym tempie."
+  hero_lead_en: "You can come back to yourself at your own pace."
+  lead_pl: "Tu stoją poradniki, które już można kupić. Przycisk prowadzi do sklepu. Własnej kasy na tej stronie nie ma."
+  lead_en: "Here are the guides already on sale. Each button takes you to a store. There is no checkout on this site."
+  disclaimer: false
+  articles:
+    - href: /poradniki/poradnik-a-terapia.html
+      title_pl: "Poradnik nie zastępuje terapii"
+      title_en: "A guide is not a substitute for therapy"
+      meta_pl: "Co książka może dać, a czego nie powinna obiecywać."
+      meta_en: "What a book can offer, and what it should not promise."
+    - soon: true
+      title_pl: "Brak kontaktu, bez sloganu"
+      title_en: "No contact, without the slogan"
+      meta_pl: "Krótki tekst o granicach po trudnym rozstaniu."
+      meta_en: "A short piece on boundaries after a difficult breakup."
+- id: romans
+  path: /romans/
+  title_pl: Romans
+  title_en: Romance
+  hero: /images/dzialy/romans.jpg
+  hero_alt_pl: "Spokojny, pastelowy brzeg jeziora, w trawie kilka polnych kwiatów."
+  hero_alt_en: "A quiet pastel lakeshore, with a few wildflowers in the grass."
+  hero_lead_pl: "Lato zostawia ślad, nawet gdy już wrócisz do domu."
+  hero_lead_en: "Summer leaves a mark, even after you go home."
+  lead_pl: "Seria Lato to cztery samodzielne powieści. Tomów nie trzeba czytać po kolei."
+  lead_en: "The Lato series is four stand-alone novels. You do not have to read them in order."
+  disclaimer: false
+  articles:
+    - href: /romans/cztery-lata-cztery-miejsca.html
+      title_pl: "Cztery lata, cztery miejsca"
+      title_en: "Four summers, four places"
+      meta_pl: "Krótko o tym, jak złożona jest seria Lato."
+      meta_en: "A short note on how the Lato series is put together."
+- id: fantasy
+  path: /fantasy-dark-romance/
+  title_pl: "Fantasy i dark romance"
+  title_en: "Fantasy and dark romance"
+  hero: /images/dzialy/fantasy.jpg
+  hero_alt_pl: "Ciemne miasto na lagunie w świetle księżyca, we mgle zarys skrzydeł."
+  hero_alt_en: "A dark city on a lagoon in moonlight, with the outline of wings in the mist."
+  hero_lead_pl: "W ciemniejszym świecie też szuka się bliskości."
+  hero_lead_en: "Even in a darker world, people look for closeness."
+  lead_pl: "Powieści fantasy z romansem, dla dorosłych. Poniżej tytuły, które są już w sprzedaży. Przycisk prowadzi do sklepu. Własnej kasy na tej stronie nie ma."
+  lead_en: "Fantasy novels with a romance, for adult readers. The titles below are already on sale. Each button takes you to a store. There is no checkout on this site."
+  disclaimer: false
+  articles: []
+- id: powiesci
+  path: /powiesci/
+  title_pl: Powieści
+  title_en: Novels
+  hero: /images/dzialy/powiesci.jpg
+  hero_alt_pl: "Zamknięta książka na parapecie przy deszczowym oknie, obok ciepła lampa."
+  hero_alt_en: "A closed book on a windowsill by a rainy window, with a warm lamp beside it."
+  hero_lead_pl: "Niektóre historie rosną obok poradników, z tego samego doświadczenia."
+  hero_lead_en: "Some stories grow beside the guides, from the same kind of experience."
+  lead_pl: "Te powieści mówią o wychodzeniu z przemocy i o powrocie do zwyczajnego życia. Stoją obok poradników, ale ich nie zastępują."
+  lead_en: "These novels are about leaving violence and finding an ordinary life again. They stand beside the guides, but they do not replace them."
+  disclaimer: false
+  articles:
+    - href: /powiesci/powiesc-i-poradnik.html
+      title_pl: "Powieść obok poradnika"
+      title_en: "A novel beside a guide"
+      meta_pl: "Dlaczego jedna historia nie zastępuje drugiej."
+      meta_en: "Why one story does not take the place of the other."
+- id: ekonomia
+  path: /ekonomia/
+  title_pl: Ekonomia
+  title_en: Economy
+  hero: /images/dzialy/ekonomia.jpg
+  hero_alt_pl: "Granatowy blat, notes, linijka i wykres bez podpisów."
+  hero_alt_en: "A navy tabletop, a notebook, a ruler and a chart without labels."
+  hero_lead_pl: "Najpierw zrozumieć, potem dopiero decydować."
+  hero_lead_en: "Understand first, then decide."
+  lead_pl: "Dział o finansach i edukacji rynkowej. Książki i narzędzia podpisuje Tom Lockhart. Poradnik o rynku walutowym jest w sprzedaży. Dziennik tradingowy ukaże się wkrótce. To materiał edukacyjny, nie porada inwestycyjna."
+  lead_en: "A section on finance and market education. The books and tools are by Tom Lockhart. The currency-market guide is on sale. The trading journal will be available soon. This is educational material, not investment advice."
+  disclaimer: true
+  articles:
+    - href: /ekonomia/czym-jest-rynek-forex.html
+      title_pl: "Czym jest rynek Forex"
+      title_en: "What the Forex market is"
+      meta_pl: "Nazwy i mechanizm, bez zachęty do otwierania rachunku."
+      meta_en: "The names and the mechanism, with no invitation to open an account."
+    - href: /ekonomia/lot-pips-dzwignia.html
+      title_pl: "Lot, pips i dźwignia, bez czarowania"
+      title_en: "Lots, pips and leverage, without the spell"
+      meta_pl: "Trzy pojęcia, które często wracają we wstępach."
+      meta_en: "Three terms that come up in almost every introduction."
+    - href: /ekonomia/demo-pospiech-i-pierwsze-bledy.html
+      title_pl: "Demo, pośpiech i pierwsze błędy"
+      title_en: "A demo account, haste, and early mistakes"
+      meta_pl: "Dlaczego ćwiczenie kliknięć to nie to samo, co własne pieniądze."
+      meta_en: "Why practising the clicks is not the same as using your own money."

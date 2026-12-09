@@ -1,0 +1,53 @@
+---
+layout: site
+---
+{% assign sec = site.data.sections | where: "id", page.section | first %}
+<p class="crumb wrap wrap--wide"><a href="/"><span class="t-pl" lang="pl">Strona główna</span><span class="t-en" lang="en">Home</span></a> <span aria-hidden="true">/</span> <span class="t-pl" lang="pl">{{ sec.title_pl }}</span><span class="t-en" lang="en">{{ sec.title_en }}</span></p>
+<section class="hero">
+  <img class="hero__img" src="{{ sec.hero }}" width="1600" height="900" alt="{{ sec.hero_alt_pl }}" data-alt-pl="{{ sec.hero_alt_pl | escape }}" data-alt-en="{{ sec.hero_alt_en | escape }}">
+  <div class="hero__shade">
+    <div class="wrap wrap--wide">
+      <p class="eyebrow"><span class="t-pl" lang="pl">Dział</span><span class="t-en" lang="en">Section</span></p>
+      <h1><span class="t-pl" lang="pl">{{ sec.title_pl }}</span><span class="t-en" lang="en">{{ sec.title_en }}</span></h1>
+      <p class="hero__lead"><span class="t-pl" lang="pl">{{ sec.hero_lead_pl }}</span><span class="t-en" lang="en">{{ sec.hero_lead_en }}</span></p>
+    </div>
+  </div>
+</section>
+<section class="wrap wrap--wide">
+  <p class="section-lead t-pl" lang="pl">{{ sec.lead_pl }}</p>
+  <p class="section-lead t-en" lang="en">{{ sec.lead_en }}</p>
+</section>
+{% if sec.disclaimer %}
+<aside class="disclaimer wrap wrap--wide" role="note">
+  <p class="t-pl" lang="pl">Teksty i produkty w tym dziale służą wyłącznie edukacji. Nie są poradą inwestycyjną, nie wskazują, czy i jak inwestować, i nie obiecują zysku. Decyzje finansowe każdy podejmuje na własną odpowiedzialność.</p>
+  <p class="t-en" lang="en">The texts and products in this section are for education only. They are not investment advice, they do not tell you whether or how to invest, and they do not promise a profit. Financial decisions remain your own responsibility.</p>
+</aside>
+{% endif %}
+<h2 class="wrap wrap--wide">{% if page.section == "ekonomia" %}<span class="t-pl" lang="pl">Książki i narzędzia</span><span class="t-en" lang="en">Books and tools</span>{% else %}<span class="t-pl" lang="pl">Książki</span><span class="t-en" lang="en">Books</span>{% endif %}</h2>
+<div class="book-grid wrap wrap--wide">
+  {% assign books = site.data.books | where: "section", page.section %}
+  {% for book in books %}
+    {% include book-card.html %}
+  {% endfor %}
+</div>
+<section class="articles wrap wrap--wide" aria-labelledby="artykuly">
+  <h2 id="artykuly"><span class="t-pl" lang="pl">Artykuły</span><span class="t-en" lang="en">Articles</span></h2>
+  <ul class="article-list">
+    {% for post in site.posts %}
+      {% if post.section == page.section %}
+      <li><a href="{{ post.url }}"><span class="t-pl" lang="pl">{{ post.title }}</span><span class="t-en" lang="en">{{ post.title_en | default: post.title }}</span></a><span class="meta"><span class="t-pl" lang="pl">{{ post.description }}</span><span class="t-en" lang="en">{{ post.description_en | default: post.description }}</span></span></li>
+      {% endif %}
+    {% endfor %}
+    {% for item in sec.articles %}
+      <li>
+        {% if item.href %}
+        <a href="{{ item.href }}"><span class="t-pl" lang="pl">{{ item.title_pl }}</span><span class="t-en" lang="en">{{ item.title_en }}</span></a>
+        {% else %}
+        <span class="t-pl" lang="pl">{{ item.title_pl }}</span><span class="t-en" lang="en">{{ item.title_en }}</span>
+        {% if item.soon %}<span class="soon t-pl" lang="pl">wkrótce</span><span class="soon t-en" lang="en">coming soon</span>{% endif %}
+        {% endif %}
+        <span class="meta"><span class="t-pl" lang="pl">{{ item.meta_pl }}</span><span class="t-en" lang="en">{{ item.meta_en }}</span></span>
+      </li>
+    {% endfor %}
+  </ul>
+</section>

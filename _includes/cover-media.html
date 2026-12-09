@@ -1,0 +1,17 @@
+{% if book.cover %}
+<img src="{{ book.cover }}" width="480" height="768" alt="{{ book.alt_pl | default: book.title }}"{% if book.alt_pl %} data-alt-pl="{{ book.alt_pl | escape }}"{% endif %}{% if book.alt_en %} data-alt-en="{{ book.alt_en | escape }}"{% endif %}{% if lazy %} loading="lazy" decoding="async"{% else %} fetchpriority="high"{% endif %}>
+{% else %}
+<span class="text-tile">
+  <strong>{{ book.title }}</strong>
+  <em>{{ book.author }}</em>
+</span>
+{% endif %}
+{% if book.status == "soon" or book.adult %}
+<span class="card__flags">
+  {% if book.status == "soon" %}
+  <span class="badge t-pl" lang="pl">Wkrótce</span>
+  <span class="badge t-en" lang="en">Coming soon</span>
+  {% endif %}
+  {% if book.adult %}<span class="badge">18+</span>{% endif %}
+</span>
+{% endif %}

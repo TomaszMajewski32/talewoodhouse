@@ -1,0 +1,35 @@
+<section class="contact wrap wrap--wide" aria-labelledby="kontakt">
+  <h2 id="kontakt">
+    <span class="t-pl" lang="pl">Kontakt</span><span class="t-en" lang="en">Contact</span>
+  </h2>
+  <ul class="mails">
+    <li>
+      <a href="mailto:kontakt@talewoodhouse.com">kontakt@talewoodhouse.com</a>
+      <span class="mails__hint t-pl" lang="pl">sprawy wydawnictwa</span>
+      <span class="mails__hint t-en" lang="en">the publisher</span>
+    </li>
+    <li>
+      <a href="mailto:listy@talewoodhouse.com">listy@talewoodhouse.com</a>
+      <span class="mails__hint t-pl" lang="pl">listy od czytelniczek i czytelników o ich historiach</span>
+      <span class="mails__hint t-en" lang="en">letters from readers about their stories</span>
+    </li>
+  </ul>
+  <ul class="social">
+    {% if site.data.social.facebook != "" %}
+    <li>
+      <a class="social__link" data-social="facebook" href="{{ site.data.social.facebook }}" rel="noopener noreferrer" target="_blank">
+        <svg class="social__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M14 8h3V4h-3c-2.8 0-5 2.2-5 5v2H6v4h3v7h4v-7h3.2l.8-4H13V9c0-.6.4-1 1-1z"/></svg>
+        <span class="social__label">Facebook</span>
+      </a>
+    </li>
+    {% endif %}
+    {% if site.data.social.instagram != "" %}
+    <li>
+      <a class="social__link" data-social="instagram" href="{{ site.data.social.instagram }}" rel="noopener noreferrer" target="_blank">
+        <svg class="social__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M8 3h8a5 5 0 0 1 5 5v8a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5V8a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v8a3 3 0 0 0 3 3h8a3 3 0 0 0 3-3V8a3 3 0 0 0-3-3H8zm9.2 1.3a1.1 1.1 0 1 1 0 2.2 1.1 1.1 0 0 1 0-2.2zM12 8.2A3.8 3.8 0 1 1 8.2 12 3.8 3.8 0 0 1 12 8.2zm0 2a1.8 1.8 0 1 0 1.8 1.8A1.8 1.8 0 0 0 12 10.2z"/></svg>
+        <span class="social__label">Instagram</span>
+      </a>
+    </li>
+    {% endif %}
+  </ul>
+</section>

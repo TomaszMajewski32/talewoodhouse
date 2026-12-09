@@ -1,0 +1,34 @@
+---
+layout: site
+title: "Artykuły | Talewood House"
+description: "Krótkie teksty Talewood House o seriach i działach wydawnictwa. Bez recenzji i bez zmyślonych liczb."
+image: /images/dzialy/romans.jpg
+section: blog
+permalink: /blog/
+---
+<p class="crumb wrap wrap--wide"><a href="/"><span class="t-pl" lang="pl">Strona główna</span><span class="t-en" lang="en">Home</span></a> <span aria-hidden="true">/</span> <span class="t-pl" lang="pl">Artykuły</span><span class="t-en" lang="en">Articles</span></p>
+<section class="blog-hero wrap wrap--wide">
+  <p class="eyebrow"><span class="t-pl" lang="pl">Czytelnia</span><span class="t-en" lang="en">Reading room</span></p>
+  <h1><span class="t-pl" lang="pl">Artykuły</span><span class="t-en" lang="en">Articles</span></h1>
+  <p class="section-lead t-pl" lang="pl">Krótkie teksty o książkach i działach wydawnictwa. Tylko to, co już wiadomo o tytułach i o samej stronie.</p>
+  <p class="section-lead t-en" lang="en">Short pieces about the books and the sections of the house. Only what is already known about the titles and the site.</p>
+</section>
+<ul class="article-list wrap wrap--wide post-list">
+  {% for post in site.posts %}
+  <li class="reveal">
+    <a href="{{ post.url }}"><span class="t-pl" lang="pl">{{ post.title }}</span><span class="t-en" lang="en">{{ post.title_en | default: post.title }}</span></a>
+    <span class="meta"><time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: "%Y-%m-%d" }}</time> · <span class="t-pl" lang="pl">{{ post.description }}</span><span class="t-en" lang="en">{{ post.description_en | default: post.description }}</span></span>
+  </li>
+  {% endfor %}
+</ul>
+<section class="articles wrap wrap--wide" aria-labelledby="z-dzialow">
+  <h2 id="z-dzialow"><span class="t-pl" lang="pl">Teksty w działach</span><span class="t-en" lang="en">Pieces filed with the sections</span></h2>
+  <ul class="article-list">
+    <li><a href="/poradniki/poradnik-a-terapia.html"><span class="t-pl" lang="pl">Poradnik nie zastępuje terapii</span><span class="t-en" lang="en">A guide is not a substitute for therapy</span></a></li>
+    <li><a href="/romans/cztery-lata-cztery-miejsca.html"><span class="t-pl" lang="pl">Cztery lata, cztery miejsca</span><span class="t-en" lang="en">Four summers, four places</span></a></li>
+    <li><a href="/powiesci/powiesc-i-poradnik.html"><span class="t-pl" lang="pl">Powieść obok poradnika</span><span class="t-en" lang="en">A novel beside a guide</span></a></li>
+    <li><a href="/ekonomia/czym-jest-rynek-forex.html"><span class="t-pl" lang="pl">Czym jest rynek Forex</span><span class="t-en" lang="en">What the Forex market is</span></a></li>
+    <li><a href="/ekonomia/lot-pips-dzwignia.html"><span class="t-pl" lang="pl">Lot, pips i dźwignia, bez czarowania</span><span class="t-en" lang="en">Lots, pips and leverage, without the spell</span></a></li>
+    <li><a href="/ekonomia/demo-pospiech-i-pierwsze-bledy.html"><span class="t-pl" lang="pl">Demo, pośpiech i pierwsze błędy</span><span class="t-en" lang="en">A demo account, haste, and early mistakes</span></a></li>
+  </ul>
+</section>

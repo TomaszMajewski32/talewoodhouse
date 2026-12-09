@@ -1,0 +1,9 @@
+---
+layout: site
+---
+<p class="crumb wrap"><a href="/"><span class="t-pl" lang="pl">Strona główna</span><span class="t-en" lang="en">Home</span></a> <span aria-hidden="true">/</span> <a href="/blog/"><span class="t-pl" lang="pl">Artykuły</span><span class="t-en" lang="en">Articles</span></a> <span aria-hidden="true">/</span> <span class="t-pl" lang="pl">{{ page.title }}</span><span class="t-en" lang="en">{{ page.title_en | default: page.title }}</span></p>
+<article class="prose wrap">
+  <h1><span class="t-pl" lang="pl">{{ page.title }}</span><span class="t-en" lang="en">{{ page.title_en | default: page.title }}</span></h1>
+  <p class="doc-date">Talewood House · <time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: "%Y-%m-%d" }}</time></p>
+  {{ content }}
+</article>

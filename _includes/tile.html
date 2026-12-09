@@ -1,0 +1,23 @@
+{% include secpath.html %}
+<article class="tile reveal" id="home-{{ book.id }}">
+  {% if store %}
+  <a class="tile__cover cover-link" href="{{ store.url }}" rel="noopener noreferrer" target="_blank">
+    {% assign lazy = true %}
+    {% include cover-media.html %}
+  </a>
+  {% else %}
+  <a class="tile__cover" href="{{ book_href }}">
+    {% assign lazy = true %}
+    {% include cover-media.html %}
+  </a>
+  {% endif %}
+  <p class="work__kind"><span class="t-pl" lang="pl">{{ book.edition_pl }}</span><span class="t-en" lang="en">{{ book.edition_en }}</span></p>
+  <h3><a href="{{ book_href }}">{% if book.title_en %}<span class="t-pl" lang="pl">{{ book.title }}</span><span class="t-en" lang="en">{{ book.title_en }}</span>{% else %}{{ book.title }}{% endif %}</a></h3>
+  <p class="work__author">{{ book.author }}</p>
+  <p class="tile__hook t-pl" lang="pl">{{ hook_pl }}</p>
+  <p class="tile__hook t-en" lang="en">{{ hook_en }}</p>
+  {% if book.price %}<p class="price">{{ book.price }}</p>{% endif %}
+  {% if store %}
+  <a class="btn" href="{{ store.url }}" rel="noopener noreferrer" target="_blank"><span class="t-pl" lang="pl">{{ store.label_pl }}</span><span class="t-en" lang="en">{{ store.label_en }}</span></a>
+  {% endif %}
+</article>

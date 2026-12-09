@@ -1,0 +1,36 @@
+<script>
+  window.TALEWOOD = {
+    facebook: {{ site.data.social.facebook | jsonify }},
+    instagram: {{ site.data.social.instagram | jsonify }},
+    tiktok: {{ site.data.social.tiktok | jsonify }},
+    youtube: {{ site.data.social.youtube | jsonify }},
+    x: {{ site.data.social.x | jsonify }}
+  };
+</script>
+<a class="skip" href="#tresc"><span class="t-pl" lang="pl">Przejdź do treści</span><span class="t-en" lang="en">Skip to content</span></a>
+<header class="top">
+  <div class="wrap wrap--wide top__inner">
+    <a class="logo" href="/"{% if page.url == "/" %} aria-current="page"{% endif %}>
+      <img class="logo__mark" src="/images/monogram.png" width="274" height="274" alt="">
+      <span class="logo__text">
+        <span class="logo__name">Talewood House</span>
+        <span class="logo__tag t-pl" lang="pl">Książki i albumy</span>
+        <span class="logo__tag t-en" lang="en">Books and albums</span>
+      </span>
+    </a>
+    <div class="lang" role="group" aria-label="Language / Język">
+      <button type="button" class="lang__btn is-active" data-set-lang="pl" aria-pressed="true">PL</button>
+      <span class="lang__sep" aria-hidden="true">·</span>
+      <button type="button" class="lang__btn" data-set-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+  <nav class="nav wrap wrap--wide" aria-label="Nawigacja / Navigation">
+    <a href="/poradniki/"{% if page.section == "poradniki" and page.layout != "post" %} aria-current="page"{% endif %}><span class="t-pl" lang="pl">Poradniki</span><span class="t-en" lang="en">Guides</span></a>
+    <a href="/romans/"{% if page.section == "romans" and page.layout != "post" %} aria-current="page"{% endif %}><span class="t-pl" lang="pl">Romans</span><span class="t-en" lang="en">Romance</span></a>
+    <a href="/fantasy-dark-romance/"{% if page.section == "fantasy" and page.layout != "post" %} aria-current="page"{% endif %}><span class="t-pl" lang="pl">Fantasy</span><span class="t-en" lang="en">Fantasy</span></a>
+    <a href="/powiesci/"{% if page.section == "powiesci" and page.layout != "post" %} aria-current="page"{% endif %}><span class="t-pl" lang="pl">Powieści</span><span class="t-en" lang="en">Novels</span></a>
+    <a href="/ekonomia/"{% if page.section == "ekonomia" and page.layout != "post" %} aria-current="page"{% endif %}><span class="t-pl" lang="pl">Ekonomia</span><span class="t-en" lang="en">Economy</span></a>
+    <a href="/blog/"{% if page.section == "blog" or page.layout == "post" %} aria-current="page"{% endif %}><span class="t-pl" lang="pl">Artykuły</span><span class="t-en" lang="en">Articles</span></a>
+    <a href="/#shorty"><span class="t-pl" lang="pl">Shorty</span><span class="t-en" lang="en">Shorts</span></a>
+  </nav>
+</header>
