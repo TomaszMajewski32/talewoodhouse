@@ -1,0 +1,36 @@
+{% include secpath.html %}
+<article class="card reveal" id="{{ book.id }}">
+  <div class="card__cover">
+    {% if store %}
+    <a class="cover-link" href="{{ store.url }}" rel="noopener noreferrer" target="_blank">
+      {% assign lazy = true %}
+      {% include cover-media.html %}
+    </a>
+    {% else %}
+      {% assign lazy = true %}
+      {% include cover-media.html %}
+    {% endif %}
+  </div>
+  <div class="card__body">
+    <p class="work__kind t-pl" lang="pl">{{ book.kind_pl }}</p>
+    <p class="work__kind t-en" lang="en">{{ book.kind_en }}</p>
+    <h3>{% if book.title_en %}<span class="t-pl" lang="pl">{{ book.title }}</span><span class="t-en" lang="en">{{ book.title_en }}</span>{% else %}{{ book.title }}{% endif %}</h3>
+    <p class="work__author">{{ book.author }}</p>
+    <p class="t-pl" lang="pl">{{ book.blurb_pl }}</p>
+    <p class="t-en" lang="en">{{ book.blurb_en }}</p>
+    {% if book.price %}
+    <p class="price">{{ book.price }} <span class="t-pl" lang="pl">· wydanie polskie</span><span class="t-en" lang="en">· Polish edition</span></p>
+    {% endif %}
+    {% if store %}
+    <p class="buy">
+      {% for item in book.stores %}
+      <a class="buy__btn" href="{{ item.url }}" rel="noopener noreferrer" target="_blank"><span class="t-pl" lang="pl">{{ item.label_pl }}</span><span class="t-en" lang="en">{{ item.label_en }}</span></a>
+      {% endfor %}
+    </p>
+    {% endif %}
+    {% if book.note_pl %}
+    <p class="work__note t-pl" lang="pl">{{ book.note_pl }}</p>
+    <p class="work__note t-en" lang="en">{{ book.note_en }}</p>
+    {% endif %}
+  </div>
+</article>

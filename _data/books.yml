@@ -1,0 +1,706 @@
+# Katalog sprzedaży.
+# Kolejność stores: przy książce polskiej najpierw Legimi, potem Virtualo, potem Books2Read.
+# Empik tylko wtedy, gdy jest prawdziwy adres (na dziś go nie ma, także przy „Tam, gdzie cichnie wiatr”).
+# Puste pole cover = kafelek z tytułem, bez rysowanej okładki.
+# Tytułów wstrzymanych z promocji tu nie ma.
+
+- id: slonce-na-przeleczy
+  title: "Słońce na przełęczy"
+  author: "Emi Wood"
+  section: romans
+  lang: pl
+  edition_pl: "Seria Lato, tom 1"
+  edition_en: "Lato series, book 1"
+  kind_pl: "Seria Lato, tom 1"
+  kind_en: "Lato series, book 1"
+  blurb_pl: "Zofia, ilustratorka z Krakowa, wyjeżdża na lato w Pieniny po rozstaniu. Wśród modrzewi i górskich potoków odzyskuje własną kreskę i spokojnie, bez pośpiechu, zaczyna ufać komuś jeszcze."
+  blurb_en: "Zofia, an illustrator from Kraków, spends a summer in the Pieniny mountains after a breakup. Among the larches and mountain streams she finds her drawing hand again, and, without hurry, begins to trust someone else."
+  hook_pl: "Lato w Pieninach po rozstaniu."
+  hook_en: "A summer in the Pieniny mountains after a breakup."
+  cover: /images/okladki/slonce-na-przeleczy.jpg
+  alt_pl: "Okładka powieści „Słońce na przełęczy”, Emi Wood, Talewood House"
+  alt_en: "Cover of the novel Słońce na przełęczy, Emi Wood, Talewood House"
+  price: "29,90 zł"
+  status: sale
+  featured: true
+  feature: 1
+  stores:
+    - name: Books2Read
+      url: "https://books2read.com/u/RB9zXB"
+      label_pl: "Wybierz sklep"
+      label_en: "Choose a store"
+
+- id: odnalazlam-siebie
+  title: "Odnalazłam siebie"
+  author: "Emi Wood"
+  section: poradniki
+  lang: pl
+  edition_pl: "Wydanie polskie"
+  edition_en: "Polish edition"
+  kind_pl: Poradnik
+  kind_en: "A guide"
+  blurb_pl: "Poradnik dla kobiet po rozstaniu z toksycznym lub narcystycznym partnerem. O bezpieczeństwie, braku kontaktu, żałobie, ćwiczeniach i planie na 30 dni. Wydanie polskie."
+  blurb_en: "A guide for women after leaving a toxic or narcissistic partner. It covers safety, no contact, grief, exercises and a 30-day plan. Polish edition."
+  hook_pl: "O bezpieczeństwie, braku kontaktu, żałobie i planie na 30 dni."
+  hook_en: "Safety, no contact, grief, exercises and a 30-day plan."
+  cover: /images/okladki/odnalazlam-siebie.jpg
+  alt_pl: "Okładka poradnika „Odnalazłam siebie”, Emi Wood, Talewood House"
+  alt_en: "Cover of the guide Odnalazłam siebie, Emi Wood, Talewood House"
+  price: "29,90 zł"
+  status: sale
+  featured: true
+  feature: 2
+  stores:
+    - name: Books2Read
+      url: "https://books2read.com/u/neZ2le"
+      label_pl: "Wybierz sklep"
+      label_en: "Choose a store"
+
+- id: sol-na-wydmach
+  title: "Sól na wydmach"
+  author: "Emi Wood"
+  section: romans
+  lang: pl
+  edition_pl: "Seria Lato, tom 2"
+  edition_en: "Lato series, book 2"
+  kind_pl: "Seria Lato, tom 2"
+  kind_en: "Lato series, book 2"
+  blurb_pl: "Julia przyjeżdża do Rowów z jedną walizką i postanowieniem, że nikomu nie będzie się tłumaczyć. Nad morzem uczy się zajmować tyle miejsca, ile potrzebuje. Powieść o wolności i letniej bliskości."
+  blurb_en: "Julia arrives in Rowy with one suitcase and a decision not to explain herself to anyone. By the sea she learns to take up as much space as she needs. A novel about freedom and a summer closeness."
+  hook_pl: "Rowy, jedna walizka, bez tłumaczenia się."
+  hook_en: "Rowy, one suitcase, and no explaining herself."
+  cover: /images/okladki/sol-na-wydmach.jpg
+  alt_pl: "Okładka powieści „Sól na wydmach”, Emi Wood, Talewood House"
+  alt_en: "Cover of the novel Sól na wydmach, Emi Wood, Talewood House"
+  price: "29,90 zł"
+  status: sale
+  featured: true
+  feature: 5
+  stores:
+    - name: Books2Read
+      url: "https://books2read.com/u/7kMgJN"
+      label_pl: "Wybierz sklep"
+      label_en: "Choose a store"
+
+
+- id: tam-gdzie-cichnie-wiatr
+  title: "Tam, gdzie cichnie wiatr"
+  author: "Emi Wood"
+  section: romans
+  lang: pl
+  edition_pl: "Seria Lato, tom 3"
+  edition_en: "Lato series, book 3"
+  kind_pl: "Seria Lato, tom 3"
+  kind_en: "Lato series, book 3"
+  blurb_pl: "Nina ma do narysowania dwadzieścia osiem map, dom nad zatoką w Rynie i plan, żeby nikomu niczego nie udowadniać. Filip uczy ją czytać wiatr, a ona jego cierpliwość. Powieść o lecie na Mazurach."
+  blurb_en: "Nina has twenty-eight maps to draw, a house on the bay in Ryn, and no plan to prove anything to anyone. Filip teaches her to read the wind, and she teaches him patience. A novel about a summer in Mazury."
+  hook_pl: "Dwadzieścia osiem map i lato na Mazurach."
+  hook_en: "Twenty-eight maps, and a summer in Mazury."
+  cover: /images/okladki/tam-gdzie-cichnie-wiatr.jpg
+  alt_pl: "Okładka powieści „Tam, gdzie cichnie wiatr”, Emi Wood, Talewood House"
+  alt_en: "Cover of the novel Tam, gdzie cichnie wiatr, Emi Wood, Talewood House"
+  price: "29,90 zł"
+  status: sale
+  featured: true
+  feature: 3
+  stores:
+    - name: Books2Read
+      url: "https://books2read.com/u/MG1xOB"
+      label_pl: "Wybierz sklep"
+      label_en: "Choose a store"
+
+- id: po-drugiej-stronie-drzwi
+  title: "Po drugiej stronie drzwi"
+  author: "Emi Wood"
+  section: powiesci
+  lang: pl
+  edition_pl: "Powieść, 18+"
+  edition_en: "A novel, 18+"
+  kind_pl: Powieść
+  kind_en: "A novel"
+  blurb_pl: "Hanna latami chodzi ciszej we własnym domu. Powieść o przemocy domowej, o odchodzeniu krok po kroku i o odzyskiwaniu zwyczajnego życia."
+  blurb_en: "For years Hanna has learned to walk more quietly in her own house. A novel about domestic violence, about leaving step by step, and about finding an ordinary life again."
+  hook_pl: "O odchodzeniu krok po kroku."
+  hook_en: "About leaving, step by step."
+  cover: /images/okladki/po-drugiej-stronie-drzwi.jpg
+  alt_pl: "Okładka powieści „Po drugiej stronie drzwi”, Emi Wood, Talewood House"
+  alt_en: "Cover of the novel Po drugiej stronie drzwi, Emi Wood, Talewood House"
+  price: "29,90 zł"
+  status: sale
+  adult: true
+  featured: true
+  feature: 4
+  note_pl: "Powieść zawiera opisy przemocy. Na końcu książki są numery pomocy."
+  note_en: "The novel includes descriptions of violence. Helpline numbers appear at the end of the book."
+  warn_pl: "Zawiera opisy przemocy."
+  warn_en: "Includes descriptions of violence."
+  stores:
+    - name: Books2Read
+      url: "https://books2read.com/u/DAX68g"
+      label_pl: "Wybierz sklep"
+      label_en: "Choose a store"
+
+- id: rana-nie-twoja
+  title: "Rana nie twoja"
+  author: "Emi Wood"
+  section: fantasy
+  lang: pl
+  edition_pl: "Krew Saverny, tom 1"
+  edition_en: "Krew Saverny series, book 1"
+  kind_pl: "Seria Krew Saverny, tom 1"
+  kind_en: "Krew Saverny series, book 1"
+  blurb_pl: "W Savernie, republice kupieckiej na lagunie, rany można przekazać. Pierwszy tom serii „Krew Saverny”: powieść fantasy z romansem, dla dorosłych (18+)."
+  blurb_en: "In Saverna, a merchant republic on a lagoon, wounds can be passed on. Book 1 of the Krew Saverny series: a fantasy novel with a romance, for adult readers (18+)."
+  hook_pl: "W Savernie rany można przekazać."
+  hook_en: "In Saverna, wounds can be passed on."
+  cover: /images/okladki/rana-nie-twoja.jpg
+  alt_pl: "Okładka powieści „Rana nie twoja”, Emi Wood, Talewood House"
+  alt_en: "Cover of the novel Rana nie twoja, Emi Wood, Talewood House"
+  price: "29,90 zł"
+  status: sale
+  adult: true
+  nowosc: true
+  home_order: 1
+  featured: true
+  feature: 6
+  note_pl: "Powieść dla dorosłych (18+). Zawiera opisy przemocy i sceny intymne."
+  note_en: "A novel for adult readers (18+). It includes descriptions of violence and intimate scenes."
+  warn_pl: "18+. Opisy przemocy i sceny intymne."
+  warn_en: "18+. Descriptions of violence and intimate scenes."
+  stores:
+    - name: Books2Read
+      url: "https://books2read.com/u/9xp728"
+      label_pl: "Wybierz sklep"
+      label_en: "Choose a store"
+
+- id: ucieczka
+  title: "Ucieczka"
+  author: "Emi Wood"
+  section: romans
+  lang: pl
+  edition_pl: "Seria Lato, tom 4"
+  edition_en: "Lato series, book 4"
+  kind_pl: "Seria Lato, tom 4"
+  kind_en: "Lato series, book 4"
+  blurb_pl: "Natalia wsiada do porannego pociągu z nowym telefonem i kartką z numerami pomocowymi. Na Roztoczu uczy się bezpieczeństwa i bliskości, która nie budzi lęku. Powieść o wychodzeniu z przemocowego związku."
+  blurb_en: "Natalia boards a morning train with a new phone and a card of helpline numbers. In Roztocze she learns safety, and a closeness that does not make her afraid. A novel about leaving a violent relationship."
+  hook_pl: "Poranny pociąg i wychodzenie z przemocowego związku."
+  hook_en: "A morning train, and leaving a violent relationship."
+  cover: /images/okladki/ucieczka.jpg
+  alt_pl: "Okładka powieści „Ucieczka”, Emi Wood, Talewood House"
+  alt_en: "Cover of the novel Ucieczka, Emi Wood, Talewood House"
+  price: "29,90 zł"
+  status: sale
+  featured: true
+  feature: 7
+  note_pl: "Powieść zawiera opisy przemocy psychicznej i fizycznej oraz sceny intymne. Na końcu książki są numery pomocy."
+  note_en: "The novel includes descriptions of psychological and physical violence, and intimate scenes. Helpline numbers appear at the end of the book."
+  warn_pl: "Opisy przemocy i sceny intymne."
+  warn_en: "Descriptions of violence and intimate scenes."
+  stores:
+    - name: Books2Read
+      url: "https://books2read.com/u/Or1nO0"
+      label_pl: "Wybierz sklep"
+      label_en: "Choose a store"
+
+- id: slack-tide
+  title: "Slack Tide"
+  author: "Emi Wood"
+  section: powiesci
+  lang: en
+  edition_pl: "Wydanie angielskie, 18+"
+  edition_en: "English edition, 18+"
+  kind_pl: "Powieść, wydanie angielskie"
+  kind_en: "A novel, English edition"
+  blurb_pl: "Josie zbyt późno rozumie, że być widzianą i być obserwowaną to nie to samo. Powieść o wyjściu z przemocowego małżeństwa na wybrzeżu Maine i o długiej drodze powrotu do siebie. Wydanie angielskie."
+  blurb_en: "Josie learns too late that being seen and being watched are not the same thing. A novel about leaving an abusive marriage on the Maine coast, and the long work of coming back to yourself."
+  hook_pl: "Być widzianą i być obserwowaną to nie to samo."
+  hook_en: "Being seen and being watched are not the same thing."
+  cover: /images/okladki/slack-tide.jpg
+  alt_pl: "Okładka powieści Slack Tide, Emi Wood, Talewood House"
+  alt_en: "Cover of the novel Slack Tide, Emi Wood, Talewood House"
+  status: sale
+  adult: true
+  featured: true
+  feature: 8
+  note_pl: "Powieść zawiera opisy przemocy. Na końcu książki są numery pomocy."
+  note_en: "The novel includes descriptions of violence. Helpline numbers appear at the end of the book."
+  warn_pl: "Zawiera opisy przemocy."
+  warn_en: "Includes descriptions of violence."
+  stores:
+    - name: Books2Read
+      url: "https://books2read.com/u/RB90ER"
+      label_pl: "Wybierz sklep"
+      label_en: "Choose a store"
+    - name: Amazon
+      url: "https://www.amazon.com/dp/B0H67SBFMP"
+      label_pl: "Kup w Amazon"
+      label_en: "Buy at Amazon"
+
+- id: i-found-myself
+  title: "I Found Myself"
+  author: "Emi Wood"
+  section: poradniki
+  lang: en
+  edition_pl: "Wydanie angielskie"
+  edition_en: "English edition"
+  kind_pl: Poradnik
+  kind_en: "A guide"
+  blurb_pl: "Angielskie wydanie poradnika „Odnalazłam siebie”. Dla kobiet po odejściu z toksycznego lub narcystycznego związku: bezpieczeństwo, brak kontaktu, żałoba, ćwiczenia i plan na 30 dni."
+  blurb_en: "The English edition of the guide. For women after leaving a toxic or narcissistic partner: safety, no contact, grief, exercises and a 30-day plan."
+  hook_pl: "Angielskie wydanie „Odnalazłam siebie”."
+  hook_en: "The English edition of the guide."
+  cover: /images/okladki/i-found-myself.jpg
+  alt_pl: "Okładka poradnika I Found Myself, Emi Wood, Talewood House"
+  alt_en: "Cover of the guide I Found Myself, Emi Wood, Talewood House"
+  status: sale
+  featured: true
+  feature: 9
+  stores:
+    - name: Books2Read
+      url: "https://books2read.com/u/pG0wvq"
+      label_pl: "Wybierz sklep"
+      label_en: "Choose a store"
+    - name: Amazon
+      url: "https://www.amazon.com/dp/B0H4PD6TX1"
+      label_pl: "Kup w Amazon"
+      label_en: "Buy at Amazon"
+
+- id: lo-que-se-queda-en-casa
+  title: "Lo que se queda en casa"
+  author: "Emi Wood"
+  section: powiesci
+  lang: es
+  edition_pl: "Wydanie hiszpańskie, 18+"
+  edition_en: "Spanish edition, 18+"
+  kind_pl: "Powieść, wydanie hiszpańskie"
+  kind_en: "A novel, Spanish edition"
+  blurb_pl: "Inés uczy się w domu, że to, co dzieje się między ścianami, zostaje tam. Powieść o wyjściu z przemocowego małżeństwa w Saragossie i o dłuższym czasie, który zaczyna się potem. Wydanie hiszpańskie."
+  blurb_en: "At home Inés learns that what happens between the walls stays there. A novel about leaving a violent marriage in Zaragoza, and about the longer stretch of time that begins afterwards. Spanish edition."
+  hook_pl: "To, co dzieje się między ścianami, zostaje tam."
+  hook_en: "What happens between the walls stays there."
+  cover: /images/okladki/lo-que-se-queda-en-casa.jpg
+  alt_pl: "Okładka powieści Lo que se queda en casa, Emi Wood, Talewood House"
+  alt_en: "Cover of the novel Lo que se queda en casa, Emi Wood, Talewood House"
+  status: sale
+  adult: true
+  featured: true
+  feature: 10
+  note_pl: "Powieść zawiera opisy przemocy. Na końcu książki są numery pomocy."
+  note_en: "The novel includes descriptions of violence. Helpline numbers appear at the end of the book."
+  warn_pl: "Zawiera opisy przemocy."
+  warn_en: "Includes descriptions of violence."
+  stores:
+    - name: Books2Read
+      url: "https://books2read.com/u/XgB07N"
+      label_pl: "Wybierz sklep"
+      label_en: "Choose a store"
+    - name: Amazon
+      url: "https://www.amazon.es/dp/B0HKR6RFGD"
+      label_pl: "Kup w Amazon"
+      label_en: "Buy at Amazon"
+
+- id: spokojny-start-forex
+  title: "Spokojny start na rynku Forex"
+  author: "Tom Lockhart"
+  section: ekonomia
+  lang: pl
+  edition_pl: "Poradnik edukacyjny"
+  edition_en: "An educational guide"
+  kind_pl: "Poradnik edukacyjny"
+  kind_en: "An educational guide"
+  blurb_pl: "Poradnik edukacyjny dla początkujących. Waluty, dźwignia, ryzyko i plan działania, wyjaśnione prostym językiem, bez obietnic szybkiego bogactwa."
+  blurb_en: "An educational guide for beginners. Currencies, leverage, risk and a plan of action, explained in plain language, with no promises of getting rich quickly."
+  hook_pl: "Waluty, dźwignia i ryzyko. Bez obietnicy zysku."
+  hook_en: "Currencies, leverage and risk. No promise of profit."
+  cover: /images/okladki/spokojny-start-forex.jpg
+  alt_pl: "Okładka poradnika „Spokojny start na rynku Forex”, Tom Lockhart, Talewood House"
+  alt_en: "Cover of the guide Spokojny start na rynku Forex, Tom Lockhart, Talewood House"
+  price: "29,90 zł"
+  status: sale
+  nowosc: true
+  home_order: 2
+  featured: true
+  feature: 11
+  note_pl: "Materiał edukacyjny. Nie jest poradą inwestycyjną i nie obiecuje zysku."
+  note_en: "Educational material. It is not investment advice and it does not promise a profit."
+  warn_pl: "To nie jest porada inwestycyjna."
+  warn_en: "This is not investment advice."
+  stores:
+    - name: Books2Read
+      url: "https://books2read.com/u/w8zN5O"
+      label_pl: "Wybierz sklep"
+      label_en: "Choose a store"
+
+- id: me-reencontre
+  title: "Me reencontré"
+  author: "Emi Wood"
+  section: poradniki
+  lang: es
+  edition_pl: "Wydanie hiszpańskie"
+  edition_en: "Spanish edition"
+  kind_pl: Poradnik
+  kind_en: "A guide"
+  blurb_pl: "Hiszpańskie wydanie poradnika „Odnalazłam siebie”. Dla kobiet po odejściu z toksycznego lub narcystycznego związku: bezpieczeństwo, brak kontaktu, żałoba, ćwiczenia i plan na 30 dni."
+  blurb_en: "The Spanish edition of the guide. For women after leaving a toxic or narcissistic partner: safety, no contact, grief, exercises and a 30-day plan."
+  hook_pl: "Hiszpańskie wydanie „Odnalazłam siebie”."
+  hook_en: "The Spanish edition of the guide."
+  cover: /images/okladki/me-reencontre.jpg
+  alt_pl: "Okładka poradnika Me reencontré, Emi Wood, Talewood House"
+  alt_en: "Cover of the guide Me reencontré, Emi Wood, Talewood House"
+  status: sale
+  featured: true
+  feature: 12
+  stores:
+    - name: Books2Read
+      url: "https://books2read.com/u/V7jREJ"
+      label_pl: "Wybierz sklep"
+      label_en: "Choose a store"
+    - name: Amazon
+      url: "https://www.amazon.es/dp/B0H8Z2XHDG"
+      label_pl: "Kup w Amazon"
+      label_en: "Buy at Amazon"
+
+- id: dosc-juz-mysle
+  title: "Dość już myślę"
+  author: "Emi Wood"
+  section: poradniki
+  lang: pl
+  edition_pl: "Wydanie polskie"
+  edition_en: "Polish edition"
+  kind_pl: Poradnik
+  kind_en: "A guide"
+  blurb_pl: "Poradnik Emi Wood. Wydanie polskie."
+  blurb_en: "A guide by Emi Wood. Polish edition."
+  cover: /images/okladki/dosc-juz-mysle.jpg
+  alt_pl: "Okładka poradnika „Dość już myślę”, Emi Wood, Talewood House"
+  alt_en: "Cover of the guide Dość już myślę, Emi Wood, Talewood House"
+  price: "29,90 zł"
+  status: sale
+  nowosc: true
+  home_order: 4
+  stores:
+    - name: Virtualo
+      url: "https://virtualo.pl/ebook/dosc-juz-mysle-i700587/"
+      label_pl: "Kup w Virtualo"
+      label_en: "Buy at Virtualo"
+
+- id: nie-musze-sie-wszystkim-podobac
+  title: "Nie muszę się wszystkim podobać"
+  author: "Emi Wood"
+  section: poradniki
+  lang: pl
+  edition_pl: "Wydanie polskie"
+  edition_en: "Polish edition"
+  kind_pl: Poradnik
+  kind_en: "A guide"
+  blurb_pl: "Poradnik Emi Wood. Wydanie polskie."
+  blurb_en: "A guide by Emi Wood. Polish edition."
+  cover: /images/okladki/nie-musze-sie-wszystkim-podobac.jpg
+  alt_pl: "Okładka poradnika „Nie muszę się wszystkim podobać”, Emi Wood, Talewood House"
+  alt_en: "Cover of the guide Nie muszę się wszystkim podobać, Emi Wood, Talewood House"
+  price: "29,90 zł"
+  status: sale
+  nowosc: true
+  home_order: 5
+  stores:
+    - name: Virtualo
+      url: "https://virtualo.pl/ebook/nie-musze-sie-wszystkim-podobac-i700615/"
+      label_pl: "Kup w Virtualo"
+      label_en: "Buy at Virtualo"
+
+- id: umiem-odpoczac
+  title: "Umiem odpocząć"
+  author: "Emi Wood"
+  section: poradniki
+  lang: pl
+  edition_pl: "Wydanie polskie"
+  edition_en: "Polish edition"
+  kind_pl: Poradnik
+  kind_en: "A guide"
+  blurb_pl: "Poradnik Emi Wood. Wydanie polskie."
+  blurb_en: "A guide by Emi Wood. Polish edition."
+  cover: /images/okladki/umiem-odpoczac.jpg
+  alt_pl: "Okładka poradnika „Umiem odpocząć”, Emi Wood, Talewood House"
+  alt_en: "Cover of the guide Umiem odpocząć, Emi Wood, Talewood House"
+  price: "29,90 zł"
+  status: sale
+  nowosc: true
+  home_order: 6
+  stores:
+    - name: Virtualo
+      url: "https://virtualo.pl/ebook/umiem-odpoczac-i700590/"
+      label_pl: "Kup w Virtualo"
+      label_en: "Buy at Virtualo"
+
+- id: enough-overthinking
+  title: "Enough Overthinking"
+  author: "Emi Wood"
+  section: poradniki
+  lang: en
+  edition_pl: "Wydanie angielskie"
+  edition_en: "English edition"
+  kind_pl: Poradnik
+  kind_en: "A guide"
+  blurb_pl: "Poradnik Emi Wood. Wydanie angielskie."
+  blurb_en: "A guide by Emi Wood. English edition."
+  cover: /images/okladki/enough-overthinking.jpg
+  alt_pl: "Okładka poradnika „Enough Overthinking”, Emi Wood, Talewood House"
+  alt_en: "Cover of the guide Enough Overthinking, Emi Wood, Talewood House"
+  status: sale
+  nowosc: true
+  home_order: 10
+  stores:
+    - name: Amazon
+      url: "https://www.amazon.com/dp/B0HV1Q5MNF"
+      label_pl: "Kup w Amazon"
+      label_en: "Buy at Amazon"
+    - name: Virtualo
+      url: "https://virtualo.pl/ebook/enough-overthinking-i700613/"
+      label_pl: "Kup w Virtualo"
+      label_en: "Buy at Virtualo"
+
+- id: i-dont-have-to-please-everyone
+  title: "I Don't Have to Please Everyone"
+  author: "Emi Wood"
+  section: poradniki
+  lang: en
+  edition_pl: "Wydanie angielskie"
+  edition_en: "English edition"
+  kind_pl: Poradnik
+  kind_en: "A guide"
+  blurb_pl: "Poradnik Emi Wood. Wydanie angielskie."
+  blurb_en: "A guide by Emi Wood. English edition."
+  cover: /images/okladki/i-dont-have-to-please-everyone.jpg
+  alt_pl: "Okładka poradnika „I Don't Have to Please Everyone”, Emi Wood, Talewood House"
+  alt_en: "Cover of the guide I Don't Have to Please Everyone, Emi Wood, Talewood House"
+  status: sale
+  nowosc: true
+  home_order: 11
+  stores:
+    - name: Amazon
+      url: "https://www.amazon.com/dp/B0HV28CGXQ"
+      label_pl: "Kup w Amazon"
+      label_en: "Buy at Amazon"
+    - name: Virtualo
+      url: "https://virtualo.pl/ebook/i-dont-have-to-please-everyone-i700592/"
+      label_pl: "Kup w Virtualo"
+      label_en: "Buy at Virtualo"
+
+- id: i-can-rest
+  title: "I Can Rest"
+  author: "Emi Wood"
+  section: poradniki
+  lang: en
+  edition_pl: "Wydanie angielskie"
+  edition_en: "English edition"
+  kind_pl: Poradnik
+  kind_en: "A guide"
+  blurb_pl: "Poradnik Emi Wood. Wydanie angielskie."
+  blurb_en: "A guide by Emi Wood. English edition."
+  cover: /images/okladki/i-can-rest.jpg
+  alt_pl: "Okładka poradnika „I Can Rest”, Emi Wood, Talewood House"
+  alt_en: "Cover of the guide I Can Rest, Emi Wood, Talewood House"
+  status: sale
+  nowosc: true
+  home_order: 12
+  stores:
+    - name: Virtualo
+      url: "https://virtualo.pl/ebook/i-can-rest-i700600/"
+      label_pl: "Kup w Virtualo"
+      label_en: "Buy at Virtualo"
+
+- id: basta-de-pensarlo-todo
+  title: "Basta de pensarlo todo"
+  author: "Emi Wood"
+  section: poradniki
+  lang: es
+  edition_pl: "Wydanie hiszpańskie"
+  edition_en: "Spanish edition"
+  kind_pl: Poradnik
+  kind_en: "A guide"
+  blurb_pl: "Poradnik Emi Wood. Wydanie hiszpańskie."
+  blurb_en: "A guide by Emi Wood. Spanish edition."
+  cover: /images/okladki/basta-de-pensarlo-todo.jpg
+  alt_pl: "Okładka poradnika „Basta de pensarlo todo”, Emi Wood, Talewood House"
+  alt_en: "Cover of the guide Basta de pensarlo todo, Emi Wood, Talewood House"
+  status: sale
+  nowosc: true
+  home_order: 13
+  stores:
+    - name: Legimi
+      url: "https://www.legimi.pl/ebook-basta-de-pensarlo-todo-emi-wood,b1765055.html"
+      label_pl: "Kup w Legimi"
+      label_en: "Buy at Legimi"
+
+- id: no-tengo-que-agradar-a-todos
+  title: "No tengo que agradar a todos"
+  author: "Emi Wood"
+  section: poradniki
+  lang: es
+  edition_pl: "Wydanie hiszpańskie"
+  edition_en: "Spanish edition"
+  kind_pl: Poradnik
+  kind_en: "A guide"
+  blurb_pl: "Poradnik Emi Wood. Wydanie hiszpańskie."
+  blurb_en: "A guide by Emi Wood. Spanish edition."
+  cover: /images/okladki/no-tengo-que-agradar-a-todos.jpg
+  alt_pl: "Okładka poradnika „No tengo que agradar a todos”, Emi Wood, Talewood House"
+  alt_en: "Cover of the guide No tengo que agradar a todos, Emi Wood, Talewood House"
+  status: sale
+  nowosc: true
+  home_order: 14
+  stores:
+    - name: Legimi
+      url: "https://www.legimi.pl/ebook-no-tengo-que-agradar-a-todos-emi-wood,b1765056.html"
+      label_pl: "Kup w Legimi"
+      label_en: "Buy at Legimi"
+
+- id: se-descansar
+  title: "Sé descansar"
+  author: "Emi Wood"
+  section: poradniki
+  lang: es
+  edition_pl: "Wydanie hiszpańskie"
+  edition_en: "Spanish edition"
+  kind_pl: Poradnik
+  kind_en: "A guide"
+  blurb_pl: "Poradnik Emi Wood. Wydanie hiszpańskie."
+  blurb_en: "A guide by Emi Wood. Spanish edition."
+  cover: /images/okladki/se-descansar.jpg
+  alt_pl: "Okładka poradnika „Sé descansar”, Emi Wood, Talewood House"
+  alt_en: "Cover of the guide Sé descansar, Emi Wood, Talewood House"
+  status: sale
+  nowosc: true
+  home_order: 15
+  stores:
+    - name: Legimi
+      url: "https://www.legimi.pl/ebook-se-descansar-emi-wood,b1765057.html"
+      label_pl: "Kup w Legimi"
+      label_en: "Buy at Legimi"
+
+- id: dziewiec-nocy-czuwania
+  title: "Dziewięć nocy czuwania"
+  author: "Emi Wood"
+  section: fantasy
+  lang: pl
+  edition_pl: "Czuwające z Vardeny, tom 1"
+  edition_en: "Czuwające z Vardeny, book 1"
+  kind_pl: "Czuwające z Vardeny, tom 1"
+  kind_en: "Czuwające z Vardeny, book 1"
+  blurb_pl: "Powieść fantasy z romansem, Emi Wood. Tom 1 serii Czuwające z Vardeny."
+  blurb_en: "A fantasy novel with a romance, by Emi Wood. Book 1 of Czuwające z Vardeny."
+  cover: /images/okladki/dziewiec-nocy-czuwania.jpg
+  alt_pl: "Okładka powieści „Dziewięć nocy czuwania”, Emi Wood, Talewood House"
+  alt_en: "Cover of the novel Dziewięć nocy czuwania, Emi Wood, Talewood House"
+  price: "29,90 zł"
+  status: sale
+  nowosc: true
+  home_order: 3
+  note_pl: "ISBN 9788369189413."
+  note_en: "ISBN 9788369189413."
+  stores:
+    - name: Legimi
+      url: "https://www.legimi.pl/ebook-dziewiec-nocy-czuwania-emi-wood,b1765048.html"
+      label_pl: "Kup w Legimi"
+      label_en: "Buy at Legimi"
+    - name: Virtualo
+      url: "https://virtualo.pl/ebook/dziewiec-nocy-czuwania-i701162/"
+      label_pl: "Kup w Virtualo"
+      label_en: "Buy at Virtualo"
+
+- id: nie-zejde-pod-wode
+  title: "Nie zejdę pod wodę"
+  author: "Emi Wood"
+  section: fantasy
+  lang: pl
+  edition_pl: "Pakt Głębi, tom 1"
+  edition_en: "Pakt Głębi, book 1"
+  kind_pl: "Pakt Głębi, tom 1"
+  kind_en: "Pakt Głębi, book 1"
+  blurb_pl: "Mroczne romantasy Emi Wood, dla dorosłych (18+). Tom 1 serii Pakt Głębi."
+  blurb_en: "Dark romantasy by Emi Wood, for adult readers (18+). Book 1 of Pakt Głębi."
+  cover: /images/okladki/nie-zejde-pod-wode.jpg
+  alt_pl: "Okładka powieści „Nie zejdę pod wodę”, Emi Wood, Talewood House"
+  alt_en: "Cover of the novel Nie zejdę pod wodę, Emi Wood, Talewood House"
+  price: "29,90 zł"
+  status: sale
+  adult: true
+  nowosc: true
+  home_order: 7
+  stores:
+    - name: Books2Read
+      url: "https://books2read.com/u/P16DKz"
+      label_pl: "Wybierz sklep"
+      label_en: "Choose a store"
+
+- id: morze-pod-piaskiem
+  title: "Morze pod piaskiem"
+  author: "Emi Wood"
+  section: fantasy
+  lang: pl
+  edition_pl: "Szkliste Piaski, tom 1"
+  edition_en: "Szkliste Piaski, book 1"
+  kind_pl: "Szkliste Piaski, tom 1"
+  kind_en: "Szkliste Piaski, book 1"
+  blurb_pl: "Mroczne romantasy Emi Wood, dla dorosłych (18+). Tom 1 serii Szkliste Piaski."
+  blurb_en: "Dark romantasy by Emi Wood, for adult readers (18+). Book 1 of Szkliste Piaski."
+  cover: /images/okladki/morze-pod-piaskiem.jpg
+  alt_pl: "Okładka powieści „Morze pod piaskiem”, Emi Wood, Talewood House"
+  alt_en: "Cover of the novel Morze pod piaskiem, Emi Wood, Talewood House"
+  price: "29,90 zł"
+  status: sale
+  adult: true
+  nowosc: true
+  home_order: 8
+  stores:
+    - name: Books2Read
+      url: "https://books2read.com/u/8DkOML"
+      label_pl: "Wybierz sklep"
+      label_en: "Choose a store"
+
+- id: nosze-grzechy-krola
+  title: "Noszę grzechy króla"
+  author: "Emi Wood"
+  section: fantasy
+  lang: pl
+  edition_pl: "Zakon Białej Grani, tom 1"
+  edition_en: "Zakon Białej Grani, book 1"
+  kind_pl: "Zakon Białej Grani, tom 1"
+  kind_en: "Zakon Białej Grani, book 1"
+  blurb_pl: "Mroczne romantasy Emi Wood, dla dorosłych (18+). Tom 1 serii Zakon Białej Grani."
+  blurb_en: "Dark romantasy by Emi Wood, for adult readers (18+). Book 1 of Zakon Białej Grani."
+  cover: /images/okladki/nosze-grzechy-krola.jpg
+  alt_pl: "Okładka powieści „Noszę grzechy króla”, Emi Wood, Talewood House"
+  alt_en: "Cover of the novel Noszę grzechy króla, Emi Wood, Talewood House"
+  price: "29,90 zł"
+  status: sale
+  adult: true
+  nowosc: true
+  home_order: 9
+  stores:
+    - name: Books2Read
+      url: "https://books2read.com/u/w8z9dO"
+      label_pl: "Wybierz sklep"
+      label_en: "Choose a store"
+
+- id: dziennik-tradingowy
+  title: "Dziennik tradingowy"
+  title_en: "Trading journal"
+  author: "Tom Lockhart"
+  section: ekonomia
+  lang: pl
+  edition_pl: "Arkusz Excel i Google Sheets"
+  edition_en: "Excel and Google Sheets workbook"
+  kind_pl: "Arkusz Excel i Google Sheets"
+  kind_en: "Excel and Google Sheets workbook"
+  blurb_pl: "Arkusz do zapisu własnych transakcji, z kalkulatorem wielkości pozycji i prostym podsumowaniem. Narzędzie do porządkowania notatek, nie poradnik, jak inwestować."
+  blurb_en: "A spreadsheet for logging your own trades, with a position-size calculator and a simple summary. A tool for keeping notes, not a guide on how to invest."
+  cover: /images/okladki/dziennik-tradingowy.jpg
+  cover_w: 480
+  cover_h: 640
+  alt_pl: "Zapowiedź arkusza „Dziennik tradingowy”"
+  alt_en: "Announcement image for the Trading journal spreadsheet"
+  status: soon
+  note_pl: "Produkt ukaże się wkrótce. Na stronie nie ma jeszcze odnośnika zakupu ani ceny."
+  note_en: "This product will be available soon. There is no purchase link or price on this page yet."

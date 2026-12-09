@@ -1,0 +1,18 @@
+{% case book.section %}
+{% when "poradniki" %}{% assign secpath = "/poradniki/" %}
+{% when "romans" %}{% assign secpath = "/romans/" %}
+{% when "fantasy" %}{% assign secpath = "/fantasy-dark-romance/" %}
+{% when "powiesci" %}{% assign secpath = "/powiesci/" %}
+{% when "ekonomia" %}{% assign secpath = "/ekonomia/" %}
+{% else %}{% assign secpath = "/" %}
+{% endcase %}
+{% assign book_href = secpath | append: "#" | append: book.id %}
+{% if book.status == "sale" and book.stores and book.stores.size > 0 %}
+  {% assign store = book.stores.first %}
+{% else %}
+  {% assign store = nil %}
+{% endif %}
+{% assign hook_pl = book.hook_pl | default: book.blurb_pl %}
+{% assign hook_en = book.hook_en | default: book.blurb_en %}
+{% assign show_title = book.title %}
+{% if book.title_en %}{% assign show_title_en = book.title_en %}{% else %}{% assign show_title_en = book.title %}{% endif %}

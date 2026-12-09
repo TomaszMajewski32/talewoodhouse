@@ -1,51 +1,23 @@
+---
+layout: null
+permalink: /sitemap.xml
+---
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://talewoodhouse.com/</loc>
-  </url>
-  <url>
-    <loc>https://talewoodhouse.com/poradniki/</loc>
-  </url>
-  <url>
-    <loc>https://talewoodhouse.com/poradniki/poradnik-a-terapia.html</loc>
-  </url>
-  <url>
-    <loc>https://talewoodhouse.com/romans/</loc>
-  </url>
-  <url>
-    <loc>https://talewoodhouse.com/romans/cztery-lata-cztery-miejsca.html</loc>
-  </url>
-  <url>
-    <loc>https://talewoodhouse.com/fantasy-dark-romance/</loc>
-  </url>
-  <url>
-    <loc>https://talewoodhouse.com/powiesci/</loc>
-  </url>
-  <url>
-    <loc>https://talewoodhouse.com/powiesci/powiesc-i-poradnik.html</loc>
-  </url>
-  <url>
-    <loc>https://talewoodhouse.com/ekonomia/</loc>
-  </url>
-  <url>
-    <loc>https://talewoodhouse.com/ekonomia/czym-jest-rynek-forex.html</loc>
-  </url>
-  <url>
-    <loc>https://talewoodhouse.com/ekonomia/lot-pips-dzwignia.html</loc>
-  </url>
-  <url>
-    <loc>https://talewoodhouse.com/ekonomia/demo-pospiech-i-pierwsze-bledy.html</loc>
-  </url>
-  <url>
-    <loc>https://talewoodhouse.com/kontakt/</loc>
-  </url>
-  <url>
-    <loc>https://talewoodhouse.com/polityka-prywatnosci/</loc>
-  </url>
-  <url>
-    <loc>https://talewoodhouse.com/regulamin/</loc>
-  </url>
-  <url>
-    <loc>https://talewoodhouse.com/cookies/</loc>
-  </url>
+{% for p in site.pages %}{% unless p.url contains "sitemap" or p.url contains "README" %}
+  <url><loc>{{ site.url }}{{ p.url }}</loc></url>
+{% endunless %}{% endfor %}
+{% for post in site.posts %}
+  <url><loc>{{ site.url }}{{ post.url }}</loc></url>
+{% endfor %}
+  <url><loc>https://talewoodhouse.com/poradniki/poradnik-a-terapia.html</loc></url>
+  <url><loc>https://talewoodhouse.com/romans/cztery-lata-cztery-miejsca.html</loc></url>
+  <url><loc>https://talewoodhouse.com/powiesci/powiesc-i-poradnik.html</loc></url>
+  <url><loc>https://talewoodhouse.com/ekonomia/czym-jest-rynek-forex.html</loc></url>
+  <url><loc>https://talewoodhouse.com/ekonomia/lot-pips-dzwignia.html</loc></url>
+  <url><loc>https://talewoodhouse.com/ekonomia/demo-pospiech-i-pierwsze-bledy.html</loc></url>
+  <url><loc>https://talewoodhouse.com/kontakt/</loc></url>
+  <url><loc>https://talewoodhouse.com/polityka-prywatnosci/</loc></url>
+  <url><loc>https://talewoodhouse.com/regulamin/</loc></url>
+  <url><loc>https://talewoodhouse.com/cookies/</loc></url>
 </urlset>

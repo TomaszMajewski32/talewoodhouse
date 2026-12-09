@@ -1,0 +1,51 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>document.documentElement.classList.add("js");</script>
+<title>{{ page.title | default: "Talewood House" }}</title>
+<meta name="description" content="{{ page.description | default: site.title }}">
+<link rel="canonical" href="{{ site.url }}{{ page.url }}">
+<meta name="theme-color" content="#F3EBDA">
+<meta name="author" content="Talewood House">
+<meta property="og:title" content="{{ page.title | default: site.title }}">
+<meta property="og:description" content="{{ page.description | default: site.title }}">
+<meta property="og:type" content="{{ page.og_type | default: 'website' }}">
+<meta property="og:url" content="{{ site.url }}{{ page.url }}">
+<meta property="og:image" content="{{ site.url }}{{ page.image | default: '/images/dzialy/poradniki.jpg' }}">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:site_name" content="Talewood House">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/images/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Talewood House",
+  "url": "https://talewoodhouse.com/",
+  "inLanguage": ["pl", "en"],
+  "publisher": {
+    "@type": "Organization",
+    "name": "Talewood House",
+    "email": "kontakt@talewoodhouse.com",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://talewoodhouse.com/images/monogram.png"
+    },
+    "sameAs": [
+      {%- assign same_comma = false -%}
+      {%- if site.data.social.instagram != "" -%}
+        {{ site.data.social.instagram | jsonify }}
+        {%- assign same_comma = true -%}
+      {%- endif -%}
+      {%- if site.data.social.facebook != "" -%}
+        {%- if same_comma -%},{%- endif -%}
+        {{ site.data.social.facebook | jsonify }}
+      {%- endif -%}
+    ]
+  }
+}
+</script>

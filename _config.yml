@@ -1,0 +1,34 @@
+title: Talewood House
+url: "https://talewoodhouse.com"
+baseurl: ""
+lang: pl
+timezone: Europe/Warsaw
+future: true
+markdown: kramdown
+# Bez motywu Primer. Własne układy są w _layouts/.
+theme: null
+kramdown:
+  input: GFM
+  hard_wrap: false
+# GitHub Pages i tak włącza te wtyczki. HTML bez front matter zostaje plikiem statycznym.
+optional_front_matter:
+  enabled: false
+plugins:
+  - jekyll-optional-front-matter
+  - jekyll-default-layout
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - scripts
+  - node_modules
+  - package.json
+  - package-lock.json
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      permalink: /blog/:title/
