@@ -52,4 +52,4 @@ Katalog jest w `_data/books.yml`.
 - `featured: true` i `feature: 13` dokładają książkę do banera na górze strony. `nowosc: true` i `home_order` dokładają ją do Nowości.
 - Tytułów wstrzymanych z promocji nie dodawaj, dopóki nie ma na to zgody.
 
-Profile Shorty są w `_data/social.yml`. Pusty adres zostaje kafelkiem „brak linku”.
+Sekcja Shorty jest wyłączona, dopóki w `_data/social.yml` nie ustawisz `shorts_enabled: true`. Pusty adres (TikTok, YouTube, X) nie tworzy kafelka. Po wpisaniu prawdziwego URL włącz flagę.

@@ -70,7 +70,7 @@ section: home
   <a href="#zapowiedzi"><span class="t-pl" lang="pl">Zapowiedzi</span><span class="t-en" lang="en">Coming soon</span></a>
   <a href="#dzialy"><span class="t-pl" lang="pl">Działy</span><span class="t-en" lang="en">Sections</span></a>
   <a href="#artykuly"><span class="t-pl" lang="pl">Artykuły</span><span class="t-en" lang="en">Articles</span></a>
-  <a href="#shorty">Shorty</a>
+  {% if site.data.social.shorts_enabled %}<a href="#shorty">Shorty</a>{% endif %}
 </nav>
 
 <section class="quotes wrap wrap--wide" data-quotes aria-label="Cytaty / Quotations">
@@ -191,41 +191,32 @@ section: home
   <p><a class="stage__more stage__more--ink" href="/blog/"><span class="t-pl" lang="pl">Wszystkie artykuły</span><span class="t-en" lang="en">All articles</span></a></p>
 </section>
 
+{% if site.data.social.shorts_enabled %}
 <section class="shorty-band" id="shorty" aria-labelledby="shorty-h">
   <div class="wrap wrap--wide">
     <h2 id="shorty-h">Shorty</h2>
-    <p class="section-lead t-pl" lang="pl">Krótkie formy i profile Talewood House. Pusty kafelek oznacza, że w konfiguracji nie ma jeszcze adresu.</p>
-    <p class="section-lead t-en" lang="en">Short-form video and the Talewood House profiles. An empty tile means the config has no address yet.</p>
-    <!-- TikTok, YouTube i X: puste pola w _data/social.yml -->
+    <p class="section-lead t-pl" lang="pl">Krótkie formy i profile Talewood House.</p>
+    <p class="section-lead t-en" lang="en">Short-form video and the Talewood House profiles.</p>
     <ul class="shorty__grid">
       {% if site.data.social.instagram != "" %}
       <li><a class="shorty__tile" href="{{ site.data.social.instagram }}" rel="noopener noreferrer" target="_blank"><span class="shorty__mark" aria-hidden="true">Ig</span><span class="shorty__name">Instagram</span><span class="shorty__go t-pl" lang="pl">Otwórz profil</span><span class="shorty__go t-en" lang="en">Open profile</span></a></li>
-      {% else %}
-      <li><div class="shorty__tile shorty__tile--wait"><span class="shorty__mark" aria-hidden="true">Ig</span><span class="shorty__name">Instagram</span><span class="shorty__go t-pl" lang="pl">Brak linku w konfiguracji</span><span class="shorty__go t-en" lang="en">No link in the config</span></div></li>
       {% endif %}
       {% if site.data.social.facebook != "" %}
       <li><a class="shorty__tile" href="{{ site.data.social.facebook }}" rel="noopener noreferrer" target="_blank"><span class="shorty__mark" aria-hidden="true">Fb</span><span class="shorty__name">Facebook</span><span class="shorty__go t-pl" lang="pl">Otwórz profil</span><span class="shorty__go t-en" lang="en">Open profile</span></a></li>
-      {% else %}
-      <li><div class="shorty__tile shorty__tile--wait"><span class="shorty__mark" aria-hidden="true">Fb</span><span class="shorty__name">Facebook</span><span class="shorty__go t-pl" lang="pl">Brak linku w konfiguracji</span><span class="shorty__go t-en" lang="en">No link in the config</span></div></li>
       {% endif %}
       {% if site.data.social.tiktok != "" %}
       <li><a class="shorty__tile" href="{{ site.data.social.tiktok }}" rel="noopener noreferrer" target="_blank"><span class="shorty__mark" aria-hidden="true">Tt</span><span class="shorty__name">TikTok</span><span class="shorty__go t-pl" lang="pl">Otwórz profil</span><span class="shorty__go t-en" lang="en">Open profile</span></a></li>
-      {% else %}
-      <li><div class="shorty__tile shorty__tile--wait"><span class="shorty__mark" aria-hidden="true">Tt</span><span class="shorty__name">TikTok</span><span class="shorty__go t-pl" lang="pl">Brak linku w konfiguracji</span><span class="shorty__go t-en" lang="en">No link in the config</span></div></li>
       {% endif %}
       {% if site.data.social.youtube != "" %}
       <li><a class="shorty__tile" href="{{ site.data.social.youtube }}" rel="noopener noreferrer" target="_blank"><span class="shorty__mark" aria-hidden="true">Yt</span><span class="shorty__name">YouTube</span><span class="shorty__go t-pl" lang="pl">Otwórz profil</span><span class="shorty__go t-en" lang="en">Open profile</span></a></li>
-      {% else %}
-      <li><div class="shorty__tile shorty__tile--wait"><span class="shorty__mark" aria-hidden="true">Yt</span><span class="shorty__name">YouTube</span><span class="shorty__go t-pl" lang="pl">Brak linku w konfiguracji</span><span class="shorty__go t-en" lang="en">No link in the config</span></div></li>
       {% endif %}
       {% if site.data.social.x != "" %}
       <li><a class="shorty__tile" href="{{ site.data.social.x }}" rel="noopener noreferrer" target="_blank"><span class="shorty__mark" aria-hidden="true">X</span><span class="shorty__name">X</span><span class="shorty__go t-pl" lang="pl">Otwórz profil</span><span class="shorty__go t-en" lang="en">Open profile</span></a></li>
-      {% else %}
-      <li><div class="shorty__tile shorty__tile--wait"><span class="shorty__mark" aria-hidden="true">X</span><span class="shorty__name">X</span><span class="shorty__go t-pl" lang="pl">Brak linku w konfiguracji</span><span class="shorty__go t-en" lang="en">No link in the config</span></div></li>
       {% endif %}
     </ul>
   </div>
 </section>
+{% endif %}
 
 <script type="application/ld+json">
 {

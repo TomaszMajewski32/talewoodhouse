@@ -1,5 +1,7 @@
 # Profile Talewood House.
-# Pusty adres zostaje kafelkiem „brak linku”. Nie wpisuj zgadywanego URL.
+# shorts_enabled: true pokazuje sekcję Shorty i link w menu.
+# Pusty adres nie tworzy kafelka. Nie wpisuj zgadywanego URL.
+shorts_enabled: false
 instagram: "https://www.instagram.com/talewoodhouse/"
 facebook: "https://www.facebook.com/share/1FjmEsEHjP/"
 tiktok: "" # UZUPEŁNIJ, gdy będzie prawdziwy profil

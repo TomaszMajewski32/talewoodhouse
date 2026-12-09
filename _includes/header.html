@@ -31,6 +31,8 @@
     <a href="/powiesci/"{% if page.section == "powiesci" and page.layout != "post" %} aria-current="page"{% endif %}><span class="t-pl" lang="pl">Powieści</span><span class="t-en" lang="en">Novels</span></a>
     <a href="/ekonomia/"{% if page.section == "ekonomia" and page.layout != "post" %} aria-current="page"{% endif %}><span class="t-pl" lang="pl">Ekonomia</span><span class="t-en" lang="en">Economy</span></a>
     <a href="/blog/"{% if page.section == "blog" or page.layout == "post" %} aria-current="page"{% endif %}><span class="t-pl" lang="pl">Artykuły</span><span class="t-en" lang="en">Articles</span></a>
+    {% if site.data.social.shorts_enabled %}
     <a href="/#shorty"><span class="t-pl" lang="pl">Shorty</span><span class="t-en" lang="en">Shorts</span></a>
+    {% endif %}
   </nav>
 </header>
